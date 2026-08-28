@@ -1,0 +1,15 @@
+# macOS metadata
+.DS_Store
+**/.DS_Store
+
+# Python environments and caches
+.venv/
+**/.venv/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+**/.pytest_cache/
+
+# Rebuildable inference cache
+Inference/StayWeigh_GreyBox_StateSpace_Ridge_Prototype_2026-08-27/cache/

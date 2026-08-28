@@ -1,0 +1,9 @@
+{
+  "protocol": "single session-stratified holdout",
+  "seed": 42,
+  "requested_nonzero_test_fraction": 0.15,
+  "train_captures": 148,
+  "test_captures": 25,
+  "actual_nonzero_test_fraction": 0.15060240963855423,
+  "zero_load_policy": "all 0 kg captures remain in train for calibration"
+}

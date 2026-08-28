@@ -1,0 +1,6 @@
+Arduino CLI: 1.5.1
+Board core: arduino:renesas_uno 1.6.0
+FQBN: arduino:renesas_uno:minima
+
+Sketch uses 54160 bytes (20%) of program storage space. Maximum is 262144 bytes.
+Global variables use 22980 bytes (70%) of dynamic memory, leaving 9788 bytes for local variables. Maximum is 32768 bytes.

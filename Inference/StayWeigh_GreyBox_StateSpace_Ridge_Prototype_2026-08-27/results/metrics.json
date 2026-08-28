@@ -1,0 +1,106 @@
+{
+  "evaluation_protocol": {
+    "split_manifest": "/Users/arthurahn/Desktop/UNIST/2026-1.5/임베디드 SW 경진대회/Inference/StayWeigh_GreyBox_StateSpace_Ridge_Prototype_2026-08-27/results/split_manifest.json",
+    "strategy": "one fixed validation capture per repeated mass; contiguous same-session same-mass captures recorded as placement batch groups",
+    "selection": "state order and Ridge alpha selected on the fixed validation split",
+    "train_captures": 314,
+    "validation_captures": 43,
+    "validation_nonzero_captures": 42,
+    "future_test_session": "s07",
+    "warning": "Exact 314/43 sizing requires splitting a multi-capture placement batch for masses that have no singleton batch. These validation points are optimistic technical-repeat checks, not independent placement tests."
+  },
+  "dataset": {
+    "path": "/Users/arthurahn/Desktop/UNIST/2026-1.5/임베디드 SW 경진대회/Data Collecting/stayweigh_data/stayweigh_s03_s04_s06_all_captures_20260827.csv",
+    "accepted_captures": 357,
+    "captures_by_session": {
+      "s03": 90,
+      "s04": 49,
+      "s06": 218
+    },
+    "identification_failures": 0
+  },
+  "selected_model": {
+    "state_order": 6,
+    "ridge_alpha": 1.0,
+    "feature_count": 116,
+    "coefficient_count": 117,
+    "training_captures": 314,
+    "empty_bed_calibration_required": true
+  },
+  "validation_raw": {
+    "all": {
+      "n": 43,
+      "mae_kg": 6.590840805301537,
+      "median_absolute_error_kg": 5.248349092412795,
+      "rmse_kg": 8.247603070548257,
+      "maximum_absolute_error_kg": 21.649599546982785,
+      "p90_absolute_error_kg": 13.586219199646251,
+      "p95_absolute_error_kg": 16.37428578993602,
+      "mean_signed_error_kg": 0.17930213097746112,
+      "within_10_percent": 0.4523809523809524,
+      "within_20_percent": 0.7142857142857143
+    },
+    "nonzero": {
+      "n": 42,
+      "mae_kg": 6.56741985915512,
+      "median_absolute_error_kg": 5.235821952747106,
+      "rmse_kg": 8.262960619157598,
+      "maximum_absolute_error_kg": 21.649599546982785,
+      "p90_absolute_error_kg": 13.906018544533582,
+      "p95_absolute_error_kg": 16.45581653236561,
+      "mean_signed_error_kg": 0.00322550210904316,
+      "within_10_percent": 0.4523809523809524,
+      "within_20_percent": 0.7142857142857143
+    },
+    "40_to_90_kg": {
+      "n": 21,
+      "mae_kg": 7.1319676650379,
+      "median_absolute_error_kg": 5.971189405428937,
+      "rmse_kg": 9.052604357535145,
+      "maximum_absolute_error_kg": 21.649599546982785,
+      "p90_absolute_error_kg": 14.906732426203334,
+      "p95_absolute_error_kg": 16.53734727479521,
+      "mean_signed_error_kg": -1.831097743708148,
+      "within_10_percent": 0.5238095238095238,
+      "within_20_percent": 0.8095238095238095
+    }
+  },
+  "validation_clipped": {
+    "all": {
+      "n": 43,
+      "mae_kg": 6.552478025139146,
+      "median_absolute_error_kg": 5.248349092412795,
+      "rmse_kg": 8.150163309900272,
+      "maximum_absolute_error_kg": 20.76475370387449,
+      "p90_absolute_error_kg": 13.586219199646251,
+      "p95_absolute_error_kg": 16.37428578993602,
+      "mean_signed_error_kg": 0.14093935081507078,
+      "within_10_percent": 0.4523809523809524,
+      "within_20_percent": 0.7142857142857143
+    },
+    "nonzero": {
+      "n": 42,
+      "mae_kg": 6.528143679465053,
+      "median_absolute_error_kg": 5.235821952747106,
+      "rmse_kg": 8.163374365905481,
+      "maximum_absolute_error_kg": 20.76475370387449,
+      "p90_absolute_error_kg": 13.906018544533582,
+      "p95_absolute_error_kg": 16.45581653236561,
+      "mean_signed_error_kg": -0.03605067758102314,
+      "within_10_percent": 0.4523809523809524,
+      "within_20_percent": 0.7142857142857143
+    },
+    "40_to_90_kg": {
+      "n": 21,
+      "mae_kg": 7.053415305657769,
+      "median_absolute_error_kg": 5.971189405428937,
+      "rmse_kg": 8.87006039113664,
+      "maximum_absolute_error_kg": 20.0,
+      "p90_absolute_error_kg": 14.906732426203334,
+      "p95_absolute_error_kg": 16.53734727479521,
+      "mean_signed_error_kg": -1.9096501030882806,
+      "within_10_percent": 0.5238095238095238,
+      "within_20_percent": 0.8095238095238095
+    }
+  }
+}

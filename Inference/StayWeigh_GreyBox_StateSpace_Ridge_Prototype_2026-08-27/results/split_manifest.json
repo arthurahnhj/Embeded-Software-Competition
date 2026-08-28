@@ -1,0 +1,2614 @@
+{
+  "format_version": 1,
+  "created_date": "2026-08-28",
+  "strategy": "one fixed validation capture per repeated mass; contiguous same-session same-mass captures recorded as placement batch groups",
+  "dataset_path": "/Users/arthurahn/Desktop/UNIST/2026-1.5/임베디드 SW 경진대회/Data Collecting/stayweigh_data/stayweigh_s03_s04_s06_all_captures_20260827.csv",
+  "dataset_capture_uid_sha256": "bd7a082578c145efe0fe8137eb0192a6b7d8d74bce45d93ee06c82c5643407fe",
+  "accepted_captures": 357,
+  "train_captures": 314,
+  "validation_captures": 43,
+  "future_test_session": "s07",
+  "single_capture_mass_kept_in_train": 25.0,
+  "validation_selection": "prefer a singleton placement batch; otherwise choose one representative from the smallest available batch while balancing sessions",
+  "batch_group_overlap_count": 10,
+  "batch_group_overlap_warning": "Exact 314/43 sizing requires splitting a multi-capture placement batch for masses that have no singleton batch. These validation points are optimistic technical-repeat checks, not independent placement tests.",
+  "train_counts_by_session": {
+    "s03": 61,
+    "s04": 43,
+    "s06": 210
+  },
+  "validation_counts_by_session": {
+    "s03": 29,
+    "s04": 6,
+    "s06": 8
+  },
+  "train_capture_uids": [
+    "bed01_s03_o001_a01_20260825_192422_644",
+    "bed01_s03_o005_a01_20260825_192514_640",
+    "bed01_s03_o006_a01_20260825_192525_247",
+    "bed01_s03_o007_a01_20260825_192532_977",
+    "bed01_s03_o012_a01_20260825_192624_170",
+    "bed01_s03_o013_a01_20260825_192631_537",
+    "bed01_s03_o016_a01_20260825_192657_184",
+    "bed01_s03_o017_a01_20260825_192708_504",
+    "bed01_s03_o018_a01_20260825_192716_665",
+    "bed01_s03_o019_a01_20260825_192727_092",
+    "bed01_s03_o020_a01_20260825_192738_567",
+    "bed01_s03_o023_a01_20260825_192822_861",
+    "bed01_s03_o024_a01_20260825_192829_260",
+    "bed01_s03_o025_a02_20260825_192842_547",
+    "bed01_s03_o026_a01_20260825_192856_253",
+    "bed01_s03_o027_a01_20260825_192908_662",
+    "bed01_s03_o032_a01_20260825_193013_620",
+    "bed01_s03_o033_a01_20260825_193025_063",
+    "bed01_s03_o034_a01_20260825_193040_206",
+    "bed01_s03_o035_a01_20260825_193054_322",
+    "bed01_s03_o040_a01_20260825_193154_638",
+    "bed01_s03_o041_a01_20260825_193209_785",
+    "bed01_s03_o042_a01_20260825_193224_343",
+    "bed01_s03_o043_a01_20260825_193248_728",
+    "bed01_s03_o044_a01_20260825_193259_612",
+    "bed01_s03_o047_a01_20260825_193327_407",
+    "bed01_s03_o048_a01_20260825_193333_685",
+    "bed01_s03_o049_a01_20260825_193340_076",
+    "bed01_s03_o050_a01_20260825_193357_556",
+    "bed01_s03_o054_a01_20260825_193443_952",
+    "bed01_s03_o055_a01_20260825_193453_719",
+    "bed01_s03_o056_a01_20260825_193508_031",
+    "bed01_s03_o057_a01_20260825_193521_692",
+    "bed01_s03_o058_a01_20260825_193539_270",
+    "bed01_s03_o059_a01_20260825_193552_698",
+    "bed01_s03_o062_a01_20260825_193711_018",
+    "bed01_s03_o063_a01_20260825_193718_322",
+    "bed01_s03_o064_a01_20260825_193728_394",
+    "bed01_s03_o065_a01_20260825_193736_317",
+    "bed01_s03_o066_a01_20260825_193748_974",
+    "bed01_s03_o067_a01_20260825_193757_660",
+    "bed01_s03_o068_a02_20260825_193822_344",
+    "bed01_s03_o069_a01_20260825_193827_085",
+    "bed01_s03_o070_a01_20260825_193838_123",
+    "bed01_s03_o071_a01_20260825_193843_340",
+    "bed01_s03_o074_a01_20260825_193906_823",
+    "bed01_s03_o075_a01_20260825_193913_144",
+    "bed01_s03_o076_a01_20260825_193923_976",
+    "bed01_s03_o077_a01_20260825_193936_059",
+    "bed01_s03_o078_a01_20260825_193956_508",
+    "bed01_s03_o079_a01_20260825_194005_348",
+    "bed01_s03_o080_a01_20260825_194018_270",
+    "bed01_s03_o082_a01_20260825_194030_364",
+    "bed01_s03_o083_a01_20260825_194036_433",
+    "bed01_s03_o084_a01_20260825_194042_746",
+    "bed01_s03_o085_a01_20260825_194100_598",
+    "bed01_s03_o086_a01_20260825_194105_286",
+    "bed01_s03_o087_a01_20260825_194115_666",
+    "bed01_s03_o088_a01_20260825_194120_411",
+    "bed01_s03_o089_a01_20260825_194136_901",
+    "bed01_s03_o090_a01_20260825_194141_049",
+    "bed01_s04_o002_a01_20260825_194916_929",
+    "bed01_s04_o003_a01_20260825_194929_923",
+    "bed01_s04_o004_a01_20260825_194949_844",
+    "bed01_s04_o005_a01_20260825_195025_192",
+    "bed01_s04_o006_a01_20260825_195104_126",
+    "bed01_s04_o007_a01_20260825_195131_532",
+    "bed01_s04_o008_a01_20260825_195136_777",
+    "bed01_s04_o009_a03_20260825_195200_721",
+    "bed01_s04_o010_a01_20260825_195207_836",
+    "bed01_s04_o011_a01_20260825_195217_696",
+    "bed01_s04_o012_a01_20260825_195221_989",
+    "bed01_s04_o013_a01_20260825_195542_945",
+    "bed01_s04_o014_a01_20260825_195548_309",
+    "bed01_s04_o015_a01_20260825_195554_383",
+    "bed01_s04_o016_a01_20260825_195558_637",
+    "bed01_s04_o019_a01_20260825_195646_632",
+    "bed01_s04_o020_a01_20260825_195651_388",
+    "bed01_s04_o021_a01_20260825_195657_502",
+    "bed01_s04_o022_a01_20260825_195701_857",
+    "bed01_s04_o023_a01_20260825_195723_269",
+    "bed01_s04_o024_a01_20260825_195729_838",
+    "bed01_s04_o025_a01_20260825_195744_144",
+    "bed01_s04_o026_a01_20260825_195749_187",
+    "bed01_s04_o027_a01_20260825_195757_234",
+    "bed01_s04_o028_a01_20260825_195801_511",
+    "bed01_s04_o029_a01_20260825_195834_844",
+    "bed01_s04_o030_a01_20260825_195843_010",
+    "bed01_s04_o032_a01_20260825_195915_712",
+    "bed01_s04_o033_a01_20260825_200026_976",
+    "bed01_s04_o034_a01_20260825_200045_609",
+    "bed01_s04_o036_a01_20260825_200103_555",
+    "bed01_s04_o037_a01_20260825_200108_287",
+    "bed01_s04_o038_a01_20260825_200142_852",
+    "bed01_s04_o039_a01_20260825_200148_110",
+    "bed01_s04_o040_a01_20260825_200159_845",
+    "bed01_s04_o041_a01_20260825_200204_192",
+    "bed01_s04_o042_a01_20260825_200233_244",
+    "bed01_s04_o043_a01_20260825_200238_171",
+    "bed01_s04_o044_a01_20260825_200245_653",
+    "bed01_s04_o045_a01_20260825_200250_919",
+    "bed01_s04_o046_a01_20260825_200259_682",
+    "bed01_s04_o047_a01_20260825_200304_206",
+    "bed01_s04_o048_a01_20260825_200312_652",
+    "bed01_s06_o001_a01_20260827_204619_755",
+    "bed01_s06_o002_a01_20260827_204623_914",
+    "bed01_s06_o003_a01_20260827_204627_773",
+    "bed01_s06_o004_a01_20260827_204809_835",
+    "bed01_s06_o005_a01_20260827_204814_209",
+    "bed01_s06_o006_a01_20260827_204844_175",
+    "bed01_s06_o007_a01_20260827_204848_396",
+    "bed01_s06_o008_a01_20260827_204853_225",
+    "bed01_s06_o009_a01_20260827_204916_612",
+    "bed01_s06_o010_a01_20260827_204920_499",
+    "bed01_s06_o011_a01_20260827_204924_378",
+    "bed01_s06_o012_a01_20260827_204932_334",
+    "bed01_s06_o013_a01_20260827_204936_781",
+    "bed01_s06_o014_a01_20260827_204940_999",
+    "bed01_s06_o015_a01_20260827_204955_112",
+    "bed01_s06_o016_a01_20260827_204959_312",
+    "bed01_s06_o017_a01_20260827_205004_278",
+    "bed01_s06_o018_a01_20260827_205008_863",
+    "bed01_s06_o019_a01_20260827_205016_667",
+    "bed01_s06_o020_a01_20260827_205021_087",
+    "bed01_s06_o021_a01_20260827_205025_592",
+    "bed01_s06_o022_a01_20260827_205035_941",
+    "bed01_s06_o023_a01_20260827_205040_452",
+    "bed01_s06_o024_a01_20260827_205044_338",
+    "bed01_s06_o025_a01_20260827_205058_933",
+    "bed01_s06_o026_a01_20260827_205103_362",
+    "bed01_s06_o027_a01_20260827_205107_941",
+    "bed01_s06_o028_a01_20260827_205131_449",
+    "bed01_s06_o029_a01_20260827_205136_492",
+    "bed01_s06_o030_a01_20260827_205141_472",
+    "bed01_s06_o031_a01_20260827_205145_448",
+    "bed01_s06_o032_a01_20260827_205156_290",
+    "bed01_s06_o033_a01_20260827_205201_096",
+    "bed01_s06_o034_a01_20260827_205206_503",
+    "bed01_s06_o035_a01_20260827_205210_800",
+    "bed01_s06_o036_a01_20260827_205215_084",
+    "bed01_s06_o037_a01_20260827_205234_790",
+    "bed01_s06_o038_a01_20260827_205239_082",
+    "bed01_s06_o039_a01_20260827_205243_226",
+    "bed01_s06_o040_a01_20260827_205248_789",
+    "bed01_s06_o041_a01_20260827_205256_807",
+    "bed01_s06_o042_a01_20260827_205301_070",
+    "bed01_s06_o043_a01_20260827_205307_687",
+    "bed01_s06_o044_a01_20260827_205313_346",
+    "bed01_s06_o045_a01_20260827_205327_196",
+    "bed01_s06_o046_a01_20260827_205332_490",
+    "bed01_s06_o047_a01_20260827_205336_698",
+    "bed01_s06_o048_a01_20260827_205340_717",
+    "bed01_s06_o049_a01_20260827_205349_186",
+    "bed01_s06_o050_a01_20260827_205353_206",
+    "bed01_s06_o051_a01_20260827_205359_280",
+    "bed01_s06_o052_a01_20260827_205403_682",
+    "bed01_s06_o053_a01_20260827_205408_467",
+    "bed01_s06_o054_a01_20260827_205421_483",
+    "bed01_s06_o055_a01_20260827_205425_611",
+    "bed01_s06_o056_a01_20260827_205429_643",
+    "bed01_s06_o057_a01_20260827_205445_444",
+    "bed01_s06_o058_a01_20260827_205449_664",
+    "bed01_s06_o059_a01_20260827_205459_323",
+    "bed01_s06_o061_a01_20260827_205508_165",
+    "bed01_s06_o062_a01_20260827_205530_044",
+    "bed01_s06_o063_a01_20260827_205533_969",
+    "bed01_s06_o064_a01_20260827_205538_220",
+    "bed01_s06_o065_a01_20260827_205542_261",
+    "bed01_s06_o066_a01_20260827_205546_644",
+    "bed01_s06_o067_a01_20260827_205611_212",
+    "bed01_s06_o068_a01_20260827_205616_151",
+    "bed01_s06_o069_a01_20260827_205620_567",
+    "bed01_s06_o070_a01_20260827_205629_154",
+    "bed01_s06_o071_a01_20260827_205633_016",
+    "bed01_s06_o072_a01_20260827_205636_933",
+    "bed01_s06_o073_a01_20260827_205641_007",
+    "bed01_s06_o074_a01_20260827_205650_977",
+    "bed01_s06_o075_a01_20260827_205655_379",
+    "bed01_s06_o076_a01_20260827_205659_733",
+    "bed01_s06_o077_a01_20260827_205714_843",
+    "bed01_s06_o078_a01_20260827_205719_180",
+    "bed01_s06_o079_a01_20260827_205723_302",
+    "bed01_s06_o080_a01_20260827_205728_876",
+    "bed01_s06_o081_a01_20260827_205732_780",
+    "bed01_s06_o082_a01_20260827_205736_679",
+    "bed01_s06_o083_a01_20260827_205820_118",
+    "bed01_s06_o084_a01_20260827_205824_640",
+    "bed01_s06_o085_a01_20260827_205830_762",
+    "bed01_s06_o086_a01_20260827_205835_130",
+    "bed01_s06_o087_a01_20260827_205852_251",
+    "bed01_s06_o088_a01_20260827_205856_419",
+    "bed01_s06_o089_a01_20260827_205900_454",
+    "bed01_s06_o090_a01_20260827_205904_401",
+    "bed01_s06_o091_a01_20260827_205924_835",
+    "bed01_s06_o092_a01_20260827_205929_013",
+    "bed01_s06_o093_a01_20260827_205933_146",
+    "bed01_s06_o094_a01_20260827_205948_865",
+    "bed01_s06_o095_a01_20260827_205954_284",
+    "bed01_s06_o096_a01_20260827_205958_394",
+    "bed01_s06_o097_a01_20260827_210002_451",
+    "bed01_s06_o098_a01_20260827_210006_451",
+    "bed01_s06_o099_a01_20260827_210010_546",
+    "bed01_s06_o100_a01_20260827_210019_162",
+    "bed01_s06_o101_a01_20260827_210024_772",
+    "bed01_s06_o102_a01_20260827_210029_220",
+    "bed01_s06_o103_a01_20260827_210034_640",
+    "bed01_s06_o104_a01_20260827_210046_184",
+    "bed01_s06_o105_a01_20260827_210050_177",
+    "bed01_s06_o106_a01_20260827_210054_218",
+    "bed01_s06_o107_a01_20260827_210058_224",
+    "bed01_s06_o108_a01_20260827_210106_148",
+    "bed01_s06_o109_a01_20260827_210110_255",
+    "bed01_s06_o110_a01_20260827_210114_441",
+    "bed01_s06_o111_a01_20260827_210118_660",
+    "bed01_s06_o112_a01_20260827_210122_825",
+    "bed01_s06_o113_a01_20260827_210142_924",
+    "bed01_s06_o114_a01_20260827_210147_017",
+    "bed01_s06_o115_a01_20260827_210151_576",
+    "bed01_s06_o116_a01_20260827_210156_291",
+    "bed01_s06_o117_a01_20260827_210200_187",
+    "bed01_s06_o118_a01_20260827_210207_451",
+    "bed01_s06_o119_a01_20260827_210212_057",
+    "bed01_s06_o120_a01_20260827_210218_899",
+    "bed01_s06_o121_a01_20260827_210225_138",
+    "bed01_s06_o122_a01_20260827_210231_246",
+    "bed01_s06_o123_a01_20260827_210236_817",
+    "bed01_s06_o124_a01_20260827_210256_651",
+    "bed01_s06_o125_a01_20260827_210300_860",
+    "bed01_s06_o126_a01_20260827_210304_693",
+    "bed01_s06_o127_a01_20260827_210308_659",
+    "bed01_s06_o128_a01_20260827_210316_524",
+    "bed01_s06_o129_a01_20260827_210321_375",
+    "bed01_s06_o131_a01_20260827_210329_775",
+    "bed01_s06_o132_a01_20260827_210340_771",
+    "bed01_s06_o133_a01_20260827_210344_653",
+    "bed01_s06_o134_a01_20260827_210348_536",
+    "bed01_s06_o135_a01_20260827_210352_319",
+    "bed01_s06_o136_a01_20260827_210359_923",
+    "bed01_s06_o137_a01_20260827_210405_337",
+    "bed01_s06_o138_a01_20260827_210410_172",
+    "bed01_s06_o139_a01_20260827_210419_509",
+    "bed01_s06_o140_a01_20260827_210425_460",
+    "bed01_s06_o141_a01_20260827_210430_340",
+    "bed01_s06_o142_a01_20260827_210435_806",
+    "bed01_s06_o143_a01_20260827_210450_856",
+    "bed01_s06_o144_a01_20260827_210455_770",
+    "bed01_s06_o146_a01_20260827_210505_382",
+    "bed01_s06_o147_a01_20260827_210526_648",
+    "bed01_s06_o148_a01_20260827_210530_782",
+    "bed01_s06_o149_a01_20260827_210534_787",
+    "bed01_s06_o150_a01_20260827_210539_223",
+    "bed01_s06_o151_a01_20260827_210543_199",
+    "bed01_s06_o152_a01_20260827_210548_676",
+    "bed01_s06_o153_a01_20260827_210553_531",
+    "bed01_s06_o154_a01_20260827_210558_585",
+    "bed01_s06_o155_a01_20260827_210603_326",
+    "bed01_s06_o156_a01_20260827_210608_059",
+    "bed01_s06_o157_a01_20260827_210617_428",
+    "bed01_s06_o158_a01_20260827_210621_359",
+    "bed01_s06_o159_a01_20260827_210625_476",
+    "bed01_s06_o160_a01_20260827_210630_438",
+    "bed01_s06_o161_a01_20260827_210634_710",
+    "bed01_s06_o162_a01_20260827_210643_179",
+    "bed01_s06_o163_a01_20260827_210649_385",
+    "bed01_s06_o165_a01_20260827_210701_270",
+    "bed01_s06_o166_a01_20260827_210729_305",
+    "bed01_s06_o167_a01_20260827_210733_322",
+    "bed01_s06_o168_a01_20260827_210737_456",
+    "bed01_s06_o169_a01_20260827_210741_487",
+    "bed01_s06_o170_a01_20260827_210745_928",
+    "bed01_s06_o171_a01_20260827_210749_966",
+    "bed01_s06_o172_a01_20260827_210754_579",
+    "bed01_s06_o173_a01_20260827_210758_821",
+    "bed01_s06_o174_a01_20260827_210802_915",
+    "bed01_s06_o175_a01_20260827_210815_406",
+    "bed01_s06_o176_a01_20260827_210820_264",
+    "bed01_s06_o178_a01_20260827_210829_392",
+    "bed01_s06_o179_a01_20260827_210839_915",
+    "bed01_s06_o180_a01_20260827_210844_022",
+    "bed01_s06_o181_a01_20260827_210848_132",
+    "bed01_s06_o182_a01_20260827_210852_480",
+    "bed01_s06_o183_a01_20260827_210857_794",
+    "bed01_s06_o184_a01_20260827_210907_431",
+    "bed01_s06_o185_a01_20260827_210913_811",
+    "bed01_s06_o187_a01_20260827_210924_749",
+    "bed01_s06_o188_a01_20260827_210934_725",
+    "bed01_s06_o190_a01_20260827_210943_429",
+    "bed01_s06_o191_a01_20260827_210952_184",
+    "bed01_s06_o193_a01_20260827_211000_433",
+    "bed01_s06_o194_a01_20260827_211013_807",
+    "bed01_s06_o195_a01_20260827_211017_836",
+    "bed01_s06_o196_a01_20260827_211021_933",
+    "bed01_s06_o197_a01_20260827_211025_935",
+    "bed01_s06_o198_a02_20260827_211043_571",
+    "bed01_s06_o199_a01_20260827_211048_044",
+    "bed01_s06_o200_a01_20260827_211053_621",
+    "bed01_s06_o201_a01_20260827_211118_177",
+    "bed01_s06_o202_a01_20260827_211137_185",
+    "bed01_s06_o203_a01_20260827_211141_032",
+    "bed01_s06_o204_a01_20260827_211144_939",
+    "bed01_s06_o205_a01_20260827_211149_641",
+    "bed01_s06_o206_a01_20260827_211153_435",
+    "bed01_s06_o207_a01_20260827_211307_415",
+    "bed01_s06_o208_a01_20260827_211311_297",
+    "bed01_s06_o209_a01_20260827_211315_091",
+    "bed01_s06_o210_a01_20260827_211319_117",
+    "bed01_s06_o211_a01_20260827_211322_900",
+    "bed01_s06_o212_a01_20260827_211327_008",
+    "bed01_s06_o213_a01_20260827_211335_650",
+    "bed01_s06_o214_a01_20260827_211454_066",
+    "bed01_s06_o215_a01_20260827_211457_964",
+    "bed01_s06_o216_a01_20260827_211501_746",
+    "bed01_s06_o217_a01_20260827_211505_513",
+    "bed01_s06_o218_a01_20260827_211509_159"
+  ],
+  "validation_capture_uids": [
+    "bed01_s04_o049_a03_20260825_200326_203",
+    "bed01_s03_o002_a01_20260825_192440_149",
+    "bed01_s03_o003_a01_20260825_192449_308",
+    "bed01_s03_o004_a01_20260825_192459_498",
+    "bed01_s03_o008_a01_20260825_192545_427",
+    "bed01_s03_o009_a01_20260825_192557_355",
+    "bed01_s03_o010_a01_20260825_192605_553",
+    "bed01_s03_o011_a01_20260825_192611_978",
+    "bed01_s03_o014_a01_20260825_192642_355",
+    "bed01_s03_o015_a01_20260825_192649_481",
+    "bed01_s04_o035_a01_20260825_200051_330",
+    "bed01_s03_o021_a01_20260825_192804_750",
+    "bed01_s03_o022_a01_20260825_192815_291",
+    "bed01_s04_o031_a01_20260825_195851_215",
+    "bed01_s06_o060_a01_20260827_205503_824",
+    "bed01_s03_o028_a01_20260825_192921_931",
+    "bed01_s03_o029_a01_20260825_192929_784",
+    "bed01_s03_o030_a01_20260825_192941_038",
+    "bed01_s03_o031_a01_20260825_192948_292",
+    "bed01_s03_o036_a01_20260825_193116_009",
+    "bed01_s03_o037_a01_20260825_193125_283",
+    "bed01_s03_o039_a01_20260825_193145_339",
+    "bed01_s03_o038_a01_20260825_193135_626",
+    "bed01_s04_o018_a01_20260825_195618_629",
+    "bed01_s04_o017_a01_20260825_195609_821",
+    "bed01_s03_o045_a01_20260825_193310_154",
+    "bed01_s03_o046_a01_20260825_193317_335",
+    "bed01_s03_o051_a01_20260825_193406_844",
+    "bed01_s03_o052_a01_20260825_193418_588",
+    "bed01_s03_o053_a01_20260825_193431_707",
+    "bed01_s06_o130_a01_20260827_210325_645",
+    "bed01_s03_o060_a01_20260825_193647_400",
+    "bed01_s03_o061_a01_20260825_193700_412",
+    "bed01_s04_o001_a02_20260825_194828_351",
+    "bed01_s06_o145_a01_20260827_210500_627",
+    "bed01_s03_o081_a01_20260825_194024_623",
+    "bed01_s03_o072_a01_20260825_193851_753",
+    "bed01_s03_o073_a01_20260825_193900_530",
+    "bed01_s06_o164_a01_20260827_210655_228",
+    "bed01_s06_o192_a01_20260827_210956_504",
+    "bed01_s06_o177_a01_20260827_210824_920",
+    "bed01_s06_o189_a01_20260827_210939_351",
+    "bed01_s06_o186_a01_20260827_210918_753"
+  ],
+  "validation_records": [
+    {
+      "capture_uid": "bed01_s04_o049_a03_20260825_200326_203",
+      "session_id": "s04",
+      "mass_kg": 0.0,
+      "source_file": "bed01/s04/raw/bed01_s04_o049_a03_20260825_200326_203_r01_0kg_center.csv",
+      "batch_group_id": "s04_0kg_o048-o049",
+      "batch_group_size": 2,
+      "batch_group_overlap_with_train": true
+    },
+    {
+      "capture_uid": "bed01_s03_o002_a01_20260825_192440_149",
+      "session_id": "s03",
+      "mass_kg": 2.5,
+      "source_file": "bed01/s03/raw/bed01_s03_o002_a01_20260825_192440_149_r01_2p5kg_center.csv",
+      "batch_group_id": "s03_2.5kg_o002-o002",
+      "batch_group_size": 1,
+      "batch_group_overlap_with_train": false
+    },
+    {
+      "capture_uid": "bed01_s03_o003_a01_20260825_192449_308",
+      "session_id": "s03",
+      "mass_kg": 5.0,
+      "source_file": "bed01/s03/raw/bed01_s03_o003_a01_20260825_192449_308_r01_5kg_center.csv",
+      "batch_group_id": "s03_5kg_o003-o003",
+      "batch_group_size": 1,
+      "batch_group_overlap_with_train": false
+    },
+    {
+      "capture_uid": "bed01_s03_o004_a01_20260825_192459_498",
+      "session_id": "s03",
+      "mass_kg": 7.5,
+      "source_file": "bed01/s03/raw/bed01_s03_o004_a01_20260825_192459_498_r01_7p5kg_center.csv",
+      "batch_group_id": "s03_7.5kg_o004-o004",
+      "batch_group_size": 1,
+      "batch_group_overlap_with_train": false
+    },
+    {
+      "capture_uid": "bed01_s03_o008_a01_20260825_192545_427",
+      "session_id": "s03",
+      "mass_kg": 10.0,
+      "source_file": "bed01/s03/raw/bed01_s03_o008_a01_20260825_192545_427_r01_10kg_center.csv",
+      "batch_group_id": "s03_10kg_o008-o008",
+      "batch_group_size": 1,
+      "batch_group_overlap_with_train": false
+    },
+    {
+      "capture_uid": "bed01_s03_o009_a01_20260825_192557_355",
+      "session_id": "s03",
+      "mass_kg": 12.5,
+      "source_file": "bed01/s03/raw/bed01_s03_o009_a01_20260825_192557_355_r01_12p5kg_center.csv",
+      "batch_group_id": "s03_12.5kg_o009-o009",
+      "batch_group_size": 1,
+      "batch_group_overlap_with_train": false
+    },
+    {
+      "capture_uid": "bed01_s03_o010_a01_20260825_192605_553",
+      "session_id": "s03",
+      "mass_kg": 15.0,
+      "source_file": "bed01/s03/raw/bed01_s03_o010_a01_20260825_192605_553_r01_15kg_center.csv",
+      "batch_group_id": "s03_15kg_o010-o010",
+      "batch_group_size": 1,
+      "batch_group_overlap_with_train": false
+    },
+    {
+      "capture_uid": "bed01_s03_o011_a01_20260825_192611_978",
+      "session_id": "s03",
+      "mass_kg": 17.5,
+      "source_file": "bed01/s03/raw/bed01_s03_o011_a01_20260825_192611_978_r01_17p5kg_center.csv",
+      "batch_group_id": "s03_17.5kg_o011-o011",
+      "batch_group_size": 1,
+      "batch_group_overlap_with_train": false
+    },
+    {
+      "capture_uid": "bed01_s03_o014_a01_20260825_192642_355",
+      "session_id": "s03",
+      "mass_kg": 20.0,
+      "source_file": "bed01/s03/raw/bed01_s03_o014_a01_20260825_192642_355_r01_20kg_center.csv",
+      "batch_group_id": "s03_20kg_o014-o014",
+      "batch_group_size": 1,
+      "batch_group_overlap_with_train": false
+    },
+    {
+      "capture_uid": "bed01_s03_o015_a01_20260825_192649_481",
+      "session_id": "s03",
+      "mass_kg": 22.5,
+      "source_file": "bed01/s03/raw/bed01_s03_o015_a01_20260825_192649_481_r01_22p5kg_center.csv",
+      "batch_group_id": "s03_22.5kg_o015-o015",
+      "batch_group_size": 1,
+      "batch_group_overlap_with_train": false
+    },
+    {
+      "capture_uid": "bed01_s04_o035_a01_20260825_200051_330",
+      "session_id": "s04",
+      "mass_kg": 27.5,
+      "source_file": "bed01/s04/raw/bed01_s04_o035_a01_20260825_200051_330_r01_27p5kg_center.csv",
+      "batch_group_id": "s04_27.5kg_o034-o035",
+      "batch_group_size": 2,
+      "batch_group_overlap_with_train": true
+    },
+    {
+      "capture_uid": "bed01_s03_o021_a01_20260825_192804_750",
+      "session_id": "s03",
+      "mass_kg": 30.0,
+      "source_file": "bed01/s03/raw/bed01_s03_o021_a01_20260825_192804_750_r01_30kg_center.csv",
+      "batch_group_id": "s03_30kg_o021-o021",
+      "batch_group_size": 1,
+      "batch_group_overlap_with_train": false
+    },
+    {
+      "capture_uid": "bed01_s03_o022_a01_20260825_192815_291",
+      "session_id": "s03",
+      "mass_kg": 32.5,
+      "source_file": "bed01/s03/raw/bed01_s03_o022_a01_20260825_192815_291_r01_32p5kg_center.csv",
+      "batch_group_id": "s03_32.5kg_o022-o022",
+      "batch_group_size": 1,
+      "batch_group_overlap_with_train": false
+    },
+    {
+      "capture_uid": "bed01_s04_o031_a01_20260825_195851_215",
+      "session_id": "s04",
+      "mass_kg": 35.0,
+      "source_file": "bed01/s04/raw/bed01_s04_o031_a01_20260825_195851_215_r01_35kg_center.csv",
+      "batch_group_id": "s04_35kg_o031-o031",
+      "batch_group_size": 1,
+      "batch_group_overlap_with_train": false
+    },
+    {
+      "capture_uid": "bed01_s06_o060_a01_20260827_205503_824",
+      "session_id": "s06",
+      "mass_kg": 37.5,
+      "source_file": "bed01/s06/raw/bed01_s06_o060_a01_20260827_205503_824_r01_37p5kg_center.csv",
+      "batch_group_id": "s06_37.5kg_o059-o061",
+      "batch_group_size": 3,
+      "batch_group_overlap_with_train": true
+    },
+    {
+      "capture_uid": "bed01_s03_o028_a01_20260825_192921_931",
+      "session_id": "s03",
+      "mass_kg": 40.0,
+      "source_file": "bed01/s03/raw/bed01_s03_o028_a01_20260825_192921_931_r01_40kg_center.csv",
+      "batch_group_id": "s03_40kg_o028-o028",
+      "batch_group_size": 1,
+      "batch_group_overlap_with_train": false
+    },
+    {
+      "capture_uid": "bed01_s03_o029_a01_20260825_192929_784",
+      "session_id": "s03",
+      "mass_kg": 42.5,
+      "source_file": "bed01/s03/raw/bed01_s03_o029_a01_20260825_192929_784_r01_42p5kg_center.csv",
+      "batch_group_id": "s03_42.5kg_o029-o029",
+      "batch_group_size": 1,
+      "batch_group_overlap_with_train": false
+    },
+    {
+      "capture_uid": "bed01_s03_o030_a01_20260825_192941_038",
+      "session_id": "s03",
+      "mass_kg": 45.0,
+      "source_file": "bed01/s03/raw/bed01_s03_o030_a01_20260825_192941_038_r01_45kg_center.csv",
+      "batch_group_id": "s03_45kg_o030-o030",
+      "batch_group_size": 1,
+      "batch_group_overlap_with_train": false
+    },
+    {
+      "capture_uid": "bed01_s03_o031_a01_20260825_192948_292",
+      "session_id": "s03",
+      "mass_kg": 47.5,
+      "source_file": "bed01/s03/raw/bed01_s03_o031_a01_20260825_192948_292_r01_47p5kg_center.csv",
+      "batch_group_id": "s03_47.5kg_o031-o031",
+      "batch_group_size": 1,
+      "batch_group_overlap_with_train": false
+    },
+    {
+      "capture_uid": "bed01_s03_o036_a01_20260825_193116_009",
+      "session_id": "s03",
+      "mass_kg": 50.0,
+      "source_file": "bed01/s03/raw/bed01_s03_o036_a01_20260825_193116_009_r01_50kg_center.csv",
+      "batch_group_id": "s03_50kg_o036-o036",
+      "batch_group_size": 1,
+      "batch_group_overlap_with_train": false
+    },
+    {
+      "capture_uid": "bed01_s03_o037_a01_20260825_193125_283",
+      "session_id": "s03",
+      "mass_kg": 52.5,
+      "source_file": "bed01/s03/raw/bed01_s03_o037_a01_20260825_193125_283_r01_52p5kg_center.csv",
+      "batch_group_id": "s03_52.5kg_o037-o037",
+      "batch_group_size": 1,
+      "batch_group_overlap_with_train": false
+    },
+    {
+      "capture_uid": "bed01_s03_o039_a01_20260825_193145_339",
+      "session_id": "s03",
+      "mass_kg": 55.0,
+      "source_file": "bed01/s03/raw/bed01_s03_o039_a01_20260825_193145_339_r01_55kg_center.csv",
+      "batch_group_id": "s03_55kg_o039-o039",
+      "batch_group_size": 1,
+      "batch_group_overlap_with_train": false
+    },
+    {
+      "capture_uid": "bed01_s03_o038_a01_20260825_193135_626",
+      "session_id": "s03",
+      "mass_kg": 57.5,
+      "source_file": "bed01/s03/raw/bed01_s03_o038_a01_20260825_193135_626_r01_57p5kg_center.csv",
+      "batch_group_id": "s03_57.5kg_o038-o038",
+      "batch_group_size": 1,
+      "batch_group_overlap_with_train": false
+    },
+    {
+      "capture_uid": "bed01_s04_o018_a01_20260825_195618_629",
+      "session_id": "s04",
+      "mass_kg": 60.0,
+      "source_file": "bed01/s04/raw/bed01_s04_o018_a01_20260825_195618_629_r01_60kg_center.csv",
+      "batch_group_id": "s04_60kg_o018-o018",
+      "batch_group_size": 1,
+      "batch_group_overlap_with_train": false
+    },
+    {
+      "capture_uid": "bed01_s04_o017_a01_20260825_195609_821",
+      "session_id": "s04",
+      "mass_kg": 62.5,
+      "source_file": "bed01/s04/raw/bed01_s04_o017_a01_20260825_195609_821_r01_62p5kg_center.csv",
+      "batch_group_id": "s04_62.5kg_o017-o017",
+      "batch_group_size": 1,
+      "batch_group_overlap_with_train": false
+    },
+    {
+      "capture_uid": "bed01_s03_o045_a01_20260825_193310_154",
+      "session_id": "s03",
+      "mass_kg": 65.0,
+      "source_file": "bed01/s03/raw/bed01_s03_o045_a01_20260825_193310_154_r01_65kg_center.csv",
+      "batch_group_id": "s03_65kg_o045-o045",
+      "batch_group_size": 1,
+      "batch_group_overlap_with_train": false
+    },
+    {
+      "capture_uid": "bed01_s03_o046_a01_20260825_193317_335",
+      "session_id": "s03",
+      "mass_kg": 67.5,
+      "source_file": "bed01/s03/raw/bed01_s03_o046_a01_20260825_193317_335_r01_67p5kg_center.csv",
+      "batch_group_id": "s03_67.5kg_o046-o046",
+      "batch_group_size": 1,
+      "batch_group_overlap_with_train": false
+    },
+    {
+      "capture_uid": "bed01_s03_o051_a01_20260825_193406_844",
+      "session_id": "s03",
+      "mass_kg": 70.0,
+      "source_file": "bed01/s03/raw/bed01_s03_o051_a01_20260825_193406_844_r01_70kg_center.csv",
+      "batch_group_id": "s03_70kg_o051-o051",
+      "batch_group_size": 1,
+      "batch_group_overlap_with_train": false
+    },
+    {
+      "capture_uid": "bed01_s03_o052_a01_20260825_193418_588",
+      "session_id": "s03",
+      "mass_kg": 72.5,
+      "source_file": "bed01/s03/raw/bed01_s03_o052_a01_20260825_193418_588_r01_72p5kg_center.csv",
+      "batch_group_id": "s03_72.5kg_o052-o052",
+      "batch_group_size": 1,
+      "batch_group_overlap_with_train": false
+    },
+    {
+      "capture_uid": "bed01_s03_o053_a01_20260825_193431_707",
+      "session_id": "s03",
+      "mass_kg": 75.0,
+      "source_file": "bed01/s03/raw/bed01_s03_o053_a01_20260825_193431_707_r01_75kg_center.csv",
+      "batch_group_id": "s03_75kg_o053-o053",
+      "batch_group_size": 1,
+      "batch_group_overlap_with_train": false
+    },
+    {
+      "capture_uid": "bed01_s06_o130_a01_20260827_210325_645",
+      "session_id": "s06",
+      "mass_kg": 77.5,
+      "source_file": "bed01/s06/raw/bed01_s06_o130_a01_20260827_210325_645_r01_77p5kg_center.csv",
+      "batch_group_id": "s06_77.5kg_o128-o131",
+      "batch_group_size": 4,
+      "batch_group_overlap_with_train": true
+    },
+    {
+      "capture_uid": "bed01_s03_o060_a01_20260825_193647_400",
+      "session_id": "s03",
+      "mass_kg": 80.0,
+      "source_file": "bed01/s03/raw/bed01_s03_o060_a01_20260825_193647_400_r01_80kg_center.csv",
+      "batch_group_id": "s03_80kg_o060-o060",
+      "batch_group_size": 1,
+      "batch_group_overlap_with_train": false
+    },
+    {
+      "capture_uid": "bed01_s03_o061_a01_20260825_193700_412",
+      "session_id": "s03",
+      "mass_kg": 82.5,
+      "source_file": "bed01/s03/raw/bed01_s03_o061_a01_20260825_193700_412_r01_82p5kg_center.csv",
+      "batch_group_id": "s03_82.5kg_o061-o061",
+      "batch_group_size": 1,
+      "batch_group_overlap_with_train": false
+    },
+    {
+      "capture_uid": "bed01_s04_o001_a02_20260825_194828_351",
+      "session_id": "s04",
+      "mass_kg": 85.0,
+      "source_file": "bed01/s04/raw/bed01_s04_o001_a02_20260825_194828_351_r01_85kg_center.csv",
+      "batch_group_id": "s04_85kg_o001-o001",
+      "batch_group_size": 1,
+      "batch_group_overlap_with_train": false
+    },
+    {
+      "capture_uid": "bed01_s06_o145_a01_20260827_210500_627",
+      "session_id": "s06",
+      "mass_kg": 87.5,
+      "source_file": "bed01/s06/raw/bed01_s06_o145_a01_20260827_210500_627_r01_87p5kg_center.csv",
+      "batch_group_id": "s06_87.5kg_o143-o146",
+      "batch_group_size": 4,
+      "batch_group_overlap_with_train": true
+    },
+    {
+      "capture_uid": "bed01_s03_o081_a01_20260825_194024_623",
+      "session_id": "s03",
+      "mass_kg": 90.0,
+      "source_file": "bed01/s03/raw/bed01_s03_o081_a01_20260825_194024_623_r01_90kg_center.csv",
+      "batch_group_id": "s03_90kg_o081-o081",
+      "batch_group_size": 1,
+      "batch_group_overlap_with_train": false
+    },
+    {
+      "capture_uid": "bed01_s03_o072_a01_20260825_193851_753",
+      "session_id": "s03",
+      "mass_kg": 92.5,
+      "source_file": "bed01/s03/raw/bed01_s03_o072_a01_20260825_193851_753_r01_92p5kg_center.csv",
+      "batch_group_id": "s03_92.5kg_o072-o072",
+      "batch_group_size": 1,
+      "batch_group_overlap_with_train": false
+    },
+    {
+      "capture_uid": "bed01_s03_o073_a01_20260825_193900_530",
+      "session_id": "s03",
+      "mass_kg": 95.0,
+      "source_file": "bed01/s03/raw/bed01_s03_o073_a01_20260825_193900_530_r01_95kg_center.csv",
+      "batch_group_id": "s03_95kg_o073-o073",
+      "batch_group_size": 1,
+      "batch_group_overlap_with_train": false
+    },
+    {
+      "capture_uid": "bed01_s06_o164_a01_20260827_210655_228",
+      "session_id": "s06",
+      "mass_kg": 97.5,
+      "source_file": "bed01/s06/raw/bed01_s06_o164_a01_20260827_210655_228_r01_97p5kg_center.csv",
+      "batch_group_id": "s06_97.5kg_o162-o165",
+      "batch_group_size": 4,
+      "batch_group_overlap_with_train": true
+    },
+    {
+      "capture_uid": "bed01_s06_o192_a01_20260827_210956_504",
+      "session_id": "s06",
+      "mass_kg": 100.0,
+      "source_file": "bed01/s06/raw/bed01_s06_o192_a01_20260827_210956_504_r01_100kg_center.csv",
+      "batch_group_id": "s06_100kg_o191-o193",
+      "batch_group_size": 3,
+      "batch_group_overlap_with_train": true
+    },
+    {
+      "capture_uid": "bed01_s06_o177_a01_20260827_210824_920",
+      "session_id": "s06",
+      "mass_kg": 102.5,
+      "source_file": "bed01/s06/raw/bed01_s06_o177_a01_20260827_210824_920_r01_102p5kg_center.csv",
+      "batch_group_id": "s06_102.5kg_o175-o178",
+      "batch_group_size": 4,
+      "batch_group_overlap_with_train": true
+    },
+    {
+      "capture_uid": "bed01_s06_o189_a01_20260827_210939_351",
+      "session_id": "s06",
+      "mass_kg": 105.0,
+      "source_file": "bed01/s06/raw/bed01_s06_o189_a01_20260827_210939_351_r01_105kg_center.csv",
+      "batch_group_id": "s06_105kg_o188-o190",
+      "batch_group_size": 3,
+      "batch_group_overlap_with_train": true
+    },
+    {
+      "capture_uid": "bed01_s06_o186_a01_20260827_210918_753",
+      "session_id": "s06",
+      "mass_kg": 107.5,
+      "source_file": "bed01/s06/raw/bed01_s06_o186_a01_20260827_210918_753_r01_107p5kg_center.csv",
+      "batch_group_id": "s06_107.5kg_o184-o187",
+      "batch_group_size": 4,
+      "batch_group_overlap_with_train": true
+    }
+  ],
+  "batch_groups": [
+    {
+      "batch_group_id": "s03_0kg_o001-o001",
+      "session_id": "s03",
+      "mass_kg": 0.0,
+      "first_order": 1,
+      "last_order": 1,
+      "capture_uids": [
+        "bed01_s03_o001_a01_20260825_192422_644"
+      ],
+      "size": 1
+    },
+    {
+      "batch_group_id": "s03_2.5kg_o002-o002",
+      "session_id": "s03",
+      "mass_kg": 2.5,
+      "first_order": 2,
+      "last_order": 2,
+      "capture_uids": [
+        "bed01_s03_o002_a01_20260825_192440_149"
+      ],
+      "size": 1
+    },
+    {
+      "batch_group_id": "s03_5kg_o003-o003",
+      "session_id": "s03",
+      "mass_kg": 5.0,
+      "first_order": 3,
+      "last_order": 3,
+      "capture_uids": [
+        "bed01_s03_o003_a01_20260825_192449_308"
+      ],
+      "size": 1
+    },
+    {
+      "batch_group_id": "s03_7.5kg_o004-o004",
+      "session_id": "s03",
+      "mass_kg": 7.5,
+      "first_order": 4,
+      "last_order": 4,
+      "capture_uids": [
+        "bed01_s03_o004_a01_20260825_192459_498"
+      ],
+      "size": 1
+    },
+    {
+      "batch_group_id": "s03_5kg_o005-o005",
+      "session_id": "s03",
+      "mass_kg": 5.0,
+      "first_order": 5,
+      "last_order": 5,
+      "capture_uids": [
+        "bed01_s03_o005_a01_20260825_192514_640"
+      ],
+      "size": 1
+    },
+    {
+      "batch_group_id": "s03_7.5kg_o006-o006",
+      "session_id": "s03",
+      "mass_kg": 7.5,
+      "first_order": 6,
+      "last_order": 6,
+      "capture_uids": [
+        "bed01_s03_o006_a01_20260825_192525_247"
+      ],
+      "size": 1
+    },
+    {
+      "batch_group_id": "s03_2.5kg_o007-o007",
+      "session_id": "s03",
+      "mass_kg": 2.5,
+      "first_order": 7,
+      "last_order": 7,
+      "capture_uids": [
+        "bed01_s03_o007_a01_20260825_192532_977"
+      ],
+      "size": 1
+    },
+    {
+      "batch_group_id": "s03_10kg_o008-o008",
+      "session_id": "s03",
+      "mass_kg": 10.0,
+      "first_order": 8,
+      "last_order": 8,
+      "capture_uids": [
+        "bed01_s03_o008_a01_20260825_192545_427"
+      ],
+      "size": 1
+    },
+    {
+      "batch_group_id": "s03_12.5kg_o009-o009",
+      "session_id": "s03",
+      "mass_kg": 12.5,
+      "first_order": 9,
+      "last_order": 9,
+      "capture_uids": [
+        "bed01_s03_o009_a01_20260825_192557_355"
+      ],
+      "size": 1
+    },
+    {
+      "batch_group_id": "s03_15kg_o010-o010",
+      "session_id": "s03",
+      "mass_kg": 15.0,
+      "first_order": 10,
+      "last_order": 10,
+      "capture_uids": [
+        "bed01_s03_o010_a01_20260825_192605_553"
+      ],
+      "size": 1
+    },
+    {
+      "batch_group_id": "s03_17.5kg_o011-o011",
+      "session_id": "s03",
+      "mass_kg": 17.5,
+      "first_order": 11,
+      "last_order": 11,
+      "capture_uids": [
+        "bed01_s03_o011_a01_20260825_192611_978"
+      ],
+      "size": 1
+    },
+    {
+      "batch_group_id": "s03_15kg_o012-o012",
+      "session_id": "s03",
+      "mass_kg": 15.0,
+      "first_order": 12,
+      "last_order": 12,
+      "capture_uids": [
+        "bed01_s03_o012_a01_20260825_192624_170"
+      ],
+      "size": 1
+    },
+    {
+      "batch_group_id": "s03_10kg_o013-o013",
+      "session_id": "s03",
+      "mass_kg": 10.0,
+      "first_order": 13,
+      "last_order": 13,
+      "capture_uids": [
+        "bed01_s03_o013_a01_20260825_192631_537"
+      ],
+      "size": 1
+    },
+    {
+      "batch_group_id": "s03_20kg_o014-o014",
+      "session_id": "s03",
+      "mass_kg": 20.0,
+      "first_order": 14,
+      "last_order": 14,
+      "capture_uids": [
+        "bed01_s03_o014_a01_20260825_192642_355"
+      ],
+      "size": 1
+    },
+    {
+      "batch_group_id": "s03_22.5kg_o015-o015",
+      "session_id": "s03",
+      "mass_kg": 22.5,
+      "first_order": 15,
+      "last_order": 15,
+      "capture_uids": [
+        "bed01_s03_o015_a01_20260825_192649_481"
+      ],
+      "size": 1
+    },
+    {
+      "batch_group_id": "s03_27.5kg_o016-o017",
+      "session_id": "s03",
+      "mass_kg": 27.5,
+      "first_order": 16,
+      "last_order": 17,
+      "capture_uids": [
+        "bed01_s03_o016_a01_20260825_192657_184",
+        "bed01_s03_o017_a01_20260825_192708_504"
+      ],
+      "size": 2
+    },
+    {
+      "batch_group_id": "s03_22.5kg_o018-o018",
+      "session_id": "s03",
+      "mass_kg": 22.5,
+      "first_order": 18,
+      "last_order": 18,
+      "capture_uids": [
+        "bed01_s03_o018_a01_20260825_192716_665"
+      ],
+      "size": 1
+    },
+    {
+      "batch_group_id": "s03_25kg_o019-o019",
+      "session_id": "s03",
+      "mass_kg": 25.0,
+      "first_order": 19,
+      "last_order": 19,
+      "capture_uids": [
+        "bed01_s03_o019_a01_20260825_192727_092"
+      ],
+      "size": 1
+    },
+    {
+      "batch_group_id": "s03_20kg_o020-o020",
+      "session_id": "s03",
+      "mass_kg": 20.0,
+      "first_order": 20,
+      "last_order": 20,
+      "capture_uids": [
+        "bed01_s03_o020_a01_20260825_192738_567"
+      ],
+      "size": 1
+    },
+    {
+      "batch_group_id": "s03_30kg_o021-o021",
+      "session_id": "s03",
+      "mass_kg": 30.0,
+      "first_order": 21,
+      "last_order": 21,
+      "capture_uids": [
+        "bed01_s03_o021_a01_20260825_192804_750"
+      ],
+      "size": 1
+    },
+    {
+      "batch_group_id": "s03_32.5kg_o022-o022",
+      "session_id": "s03",
+      "mass_kg": 32.5,
+      "first_order": 22,
+      "last_order": 22,
+      "capture_uids": [
+        "bed01_s03_o022_a01_20260825_192815_291"
+      ],
+      "size": 1
+    },
+    {
+      "batch_group_id": "s03_35kg_o023-o023",
+      "session_id": "s03",
+      "mass_kg": 35.0,
+      "first_order": 23,
+      "last_order": 23,
+      "capture_uids": [
+        "bed01_s03_o023_a01_20260825_192822_861"
+      ],
+      "size": 1
+    },
+    {
+      "batch_group_id": "s03_37.5kg_o024-o025",
+      "session_id": "s03",
+      "mass_kg": 37.5,
+      "first_order": 24,
+      "last_order": 25,
+      "capture_uids": [
+        "bed01_s03_o024_a01_20260825_192829_260",
+        "bed01_s03_o025_a02_20260825_192842_547"
+      ],
+      "size": 2
+    },
+    {
+      "batch_group_id": "s03_35kg_o026-o026",
+      "session_id": "s03",
+      "mass_kg": 35.0,
+      "first_order": 26,
+      "last_order": 26,
+      "capture_uids": [
+        "bed01_s03_o026_a01_20260825_192856_253"
+      ],
+      "size": 1
+    },
+    {
+      "batch_group_id": "s03_32.5kg_o027-o027",
+      "session_id": "s03",
+      "mass_kg": 32.5,
+      "first_order": 27,
+      "last_order": 27,
+      "capture_uids": [
+        "bed01_s03_o027_a01_20260825_192908_662"
+      ],
+      "size": 1
+    },
+    {
+      "batch_group_id": "s03_40kg_o028-o028",
+      "session_id": "s03",
+      "mass_kg": 40.0,
+      "first_order": 28,
+      "last_order": 28,
+      "capture_uids": [
+        "bed01_s03_o028_a01_20260825_192921_931"
+      ],
+      "size": 1
+    },
+    {
+      "batch_group_id": "s03_42.5kg_o029-o029",
+      "session_id": "s03",
+      "mass_kg": 42.5,
+      "first_order": 29,
+      "last_order": 29,
+      "capture_uids": [
+        "bed01_s03_o029_a01_20260825_192929_784"
+      ],
+      "size": 1
+    },
+    {
+      "batch_group_id": "s03_45kg_o030-o030",
+      "session_id": "s03",
+      "mass_kg": 45.0,
+      "first_order": 30,
+      "last_order": 30,
+      "capture_uids": [
+        "bed01_s03_o030_a01_20260825_192941_038"
+      ],
+      "size": 1
+    },
+    {
+      "batch_group_id": "s03_47.5kg_o031-o031",
+      "session_id": "s03",
+      "mass_kg": 47.5,
+      "first_order": 31,
+      "last_order": 31,
+      "capture_uids": [
+        "bed01_s03_o031_a01_20260825_192948_292"
+      ],
+      "size": 1
+    },
+    {
+      "batch_group_id": "s03_45kg_o032-o032",
+      "session_id": "s03",
+      "mass_kg": 45.0,
+      "first_order": 32,
+      "last_order": 32,
+      "capture_uids": [
+        "bed01_s03_o032_a01_20260825_193013_620"
+      ],
+      "size": 1
+    },
+    {
+      "batch_group_id": "s03_42.5kg_o033-o033",
+      "session_id": "s03",
+      "mass_kg": 42.5,
+      "first_order": 33,
+      "last_order": 33,
+      "capture_uids": [
+        "bed01_s03_o033_a01_20260825_193025_063"
+      ],
+      "size": 1
+    },
+    {
+      "batch_group_id": "s03_40kg_o034-o034",
+      "session_id": "s03",
+      "mass_kg": 40.0,
+      "first_order": 34,
+      "last_order": 34,
+      "capture_uids": [
+        "bed01_s03_o034_a01_20260825_193040_206"
+      ],
+      "size": 1
+    },
+    {
+      "batch_group_id": "s03_20kg_o035-o035",
+      "session_id": "s03",
+      "mass_kg": 20.0,
+      "first_order": 35,
+      "last_order": 35,
+      "capture_uids": [
+        "bed01_s03_o035_a01_20260825_193054_322"
+      ],
+      "size": 1
+    },
+    {
+      "batch_group_id": "s03_50kg_o036-o036",
+      "session_id": "s03",
+      "mass_kg": 50.0,
+      "first_order": 36,
+      "last_order": 36,
+      "capture_uids": [
+        "bed01_s03_o036_a01_20260825_193116_009"
+      ],
+      "size": 1
+    },
+    {
+      "batch_group_id": "s03_52.5kg_o037-o037",
+      "session_id": "s03",
+      "mass_kg": 52.5,
+      "first_order": 37,
+      "last_order": 37,
+      "capture_uids": [
+        "bed01_s03_o037_a01_20260825_193125_283"
+      ],
+      "size": 1
+    },
+    {
+      "batch_group_id": "s03_57.5kg_o038-o038",
+      "session_id": "s03",
+      "mass_kg": 57.5,
+      "first_order": 38,
+      "last_order": 38,
+      "capture_uids": [
+        "bed01_s03_o038_a01_20260825_193135_626"
+      ],
+      "size": 1
+    },
+    {
+      "batch_group_id": "s03_55kg_o039-o039",
+      "session_id": "s03",
+      "mass_kg": 55.0,
+      "first_order": 39,
+      "last_order": 39,
+      "capture_uids": [
+        "bed01_s03_o039_a01_20260825_193145_339"
+      ],
+      "size": 1
+    },
+    {
+      "batch_group_id": "s03_57.5kg_o040-o040",
+      "session_id": "s03",
+      "mass_kg": 57.5,
+      "first_order": 40,
+      "last_order": 40,
+      "capture_uids": [
+        "bed01_s03_o040_a01_20260825_193154_638"
+      ],
+      "size": 1
+    },
+    {
+      "batch_group_id": "s03_55kg_o041-o041",
+      "session_id": "s03",
+      "mass_kg": 55.0,
+      "first_order": 41,
+      "last_order": 41,
+      "capture_uids": [
+        "bed01_s03_o041_a01_20260825_193209_785"
+      ],
+      "size": 1
+    },
+    {
+      "batch_group_id": "s03_50kg_o042-o042",
+      "session_id": "s03",
+      "mass_kg": 50.0,
+      "first_order": 42,
+      "last_order": 42,
+      "capture_uids": [
+        "bed01_s03_o042_a01_20260825_193224_343"
+      ],
+      "size": 1
+    },
+    {
+      "batch_group_id": "s03_60kg_o043-o043",
+      "session_id": "s03",
+      "mass_kg": 60.0,
+      "first_order": 43,
+      "last_order": 43,
+      "capture_uids": [
+        "bed01_s03_o043_a01_20260825_193248_728"
+      ],
+      "size": 1
+    },
+    {
+      "batch_group_id": "s03_62.5kg_o044-o044",
+      "session_id": "s03",
+      "mass_kg": 62.5,
+      "first_order": 44,
+      "last_order": 44,
+      "capture_uids": [
+        "bed01_s03_o044_a01_20260825_193259_612"
+      ],
+      "size": 1
+    },
+    {
+      "batch_group_id": "s03_65kg_o045-o045",
+      "session_id": "s03",
+      "mass_kg": 65.0,
+      "first_order": 45,
+      "last_order": 45,
+      "capture_uids": [
+        "bed01_s03_o045_a01_20260825_193310_154"
+      ],
+      "size": 1
+    },
+    {
+      "batch_group_id": "s03_67.5kg_o046-o046",
+      "session_id": "s03",
+      "mass_kg": 67.5,
+      "first_order": 46,
+      "last_order": 46,
+      "capture_uids": [
+        "bed01_s03_o046_a01_20260825_193317_335"
+      ],
+      "size": 1
+    },
+    {
+      "batch_group_id": "s03_65kg_o047-o047",
+      "session_id": "s03",
+      "mass_kg": 65.0,
+      "first_order": 47,
+      "last_order": 47,
+      "capture_uids": [
+        "bed01_s03_o047_a01_20260825_193327_407"
+      ],
+      "size": 1
+    },
+    {
+      "batch_group_id": "s03_67.5kg_o048-o048",
+      "session_id": "s03",
+      "mass_kg": 67.5,
+      "first_order": 48,
+      "last_order": 48,
+      "capture_uids": [
+        "bed01_s03_o048_a01_20260825_193333_685"
+      ],
+      "size": 1
+    },
+    {
+      "batch_group_id": "s03_62.5kg_o049-o049",
+      "session_id": "s03",
+      "mass_kg": 62.5,
+      "first_order": 49,
+      "last_order": 49,
+      "capture_uids": [
+        "bed01_s03_o049_a01_20260825_193340_076"
+      ],
+      "size": 1
+    },
+    {
+      "batch_group_id": "s03_60kg_o050-o050",
+      "session_id": "s03",
+      "mass_kg": 60.0,
+      "first_order": 50,
+      "last_order": 50,
+      "capture_uids": [
+        "bed01_s03_o050_a01_20260825_193357_556"
+      ],
+      "size": 1
+    },
+    {
+      "batch_group_id": "s03_70kg_o051-o051",
+      "session_id": "s03",
+      "mass_kg": 70.0,
+      "first_order": 51,
+      "last_order": 51,
+      "capture_uids": [
+        "bed01_s03_o051_a01_20260825_193406_844"
+      ],
+      "size": 1
+    },
+    {
+      "batch_group_id": "s03_72.5kg_o052-o052",
+      "session_id": "s03",
+      "mass_kg": 72.5,
+      "first_order": 52,
+      "last_order": 52,
+      "capture_uids": [
+        "bed01_s03_o052_a01_20260825_193418_588"
+      ],
+      "size": 1
+    },
+    {
+      "batch_group_id": "s03_75kg_o053-o053",
+      "session_id": "s03",
+      "mass_kg": 75.0,
+      "first_order": 53,
+      "last_order": 53,
+      "capture_uids": [
+        "bed01_s03_o053_a01_20260825_193431_707"
+      ],
+      "size": 1
+    },
+    {
+      "batch_group_id": "s03_77.5kg_o054-o055",
+      "session_id": "s03",
+      "mass_kg": 77.5,
+      "first_order": 54,
+      "last_order": 55,
+      "capture_uids": [
+        "bed01_s03_o054_a01_20260825_193443_952",
+        "bed01_s03_o055_a01_20260825_193453_719"
+      ],
+      "size": 2
+    },
+    {
+      "batch_group_id": "s03_75kg_o056-o056",
+      "session_id": "s03",
+      "mass_kg": 75.0,
+      "first_order": 56,
+      "last_order": 56,
+      "capture_uids": [
+        "bed01_s03_o056_a01_20260825_193508_031"
+      ],
+      "size": 1
+    },
+    {
+      "batch_group_id": "s03_72.5kg_o057-o057",
+      "session_id": "s03",
+      "mass_kg": 72.5,
+      "first_order": 57,
+      "last_order": 57,
+      "capture_uids": [
+        "bed01_s03_o057_a01_20260825_193521_692"
+      ],
+      "size": 1
+    },
+    {
+      "batch_group_id": "s03_70kg_o058-o058",
+      "session_id": "s03",
+      "mass_kg": 70.0,
+      "first_order": 58,
+      "last_order": 58,
+      "capture_uids": [
+        "bed01_s03_o058_a01_20260825_193539_270"
+      ],
+      "size": 1
+    },
+    {
+      "batch_group_id": "s03_60kg_o059-o059",
+      "session_id": "s03",
+      "mass_kg": 60.0,
+      "first_order": 59,
+      "last_order": 59,
+      "capture_uids": [
+        "bed01_s03_o059_a01_20260825_193552_698"
+      ],
+      "size": 1
+    },
+    {
+      "batch_group_id": "s03_80kg_o060-o060",
+      "session_id": "s03",
+      "mass_kg": 80.0,
+      "first_order": 60,
+      "last_order": 60,
+      "capture_uids": [
+        "bed01_s03_o060_a01_20260825_193647_400"
+      ],
+      "size": 1
+    },
+    {
+      "batch_group_id": "s03_82.5kg_o061-o061",
+      "session_id": "s03",
+      "mass_kg": 82.5,
+      "first_order": 61,
+      "last_order": 61,
+      "capture_uids": [
+        "bed01_s03_o061_a01_20260825_193700_412"
+      ],
+      "size": 1
+    },
+    {
+      "batch_group_id": "s03_85kg_o062-o062",
+      "session_id": "s03",
+      "mass_kg": 85.0,
+      "first_order": 62,
+      "last_order": 62,
+      "capture_uids": [
+        "bed01_s03_o062_a01_20260825_193711_018"
+      ],
+      "size": 1
+    },
+    {
+      "batch_group_id": "s03_87.5kg_o063-o065",
+      "session_id": "s03",
+      "mass_kg": 87.5,
+      "first_order": 63,
+      "last_order": 65,
+      "capture_uids": [
+        "bed01_s03_o063_a01_20260825_193718_322",
+        "bed01_s03_o064_a01_20260825_193728_394",
+        "bed01_s03_o065_a01_20260825_193736_317"
+      ],
+      "size": 3
+    },
+    {
+      "batch_group_id": "s03_85kg_o066-o066",
+      "session_id": "s03",
+      "mass_kg": 85.0,
+      "first_order": 66,
+      "last_order": 66,
+      "capture_uids": [
+        "bed01_s03_o066_a01_20260825_193748_974"
+      ],
+      "size": 1
+    },
+    {
+      "batch_group_id": "s03_82.5kg_o067-o067",
+      "session_id": "s03",
+      "mass_kg": 82.5,
+      "first_order": 67,
+      "last_order": 67,
+      "capture_uids": [
+        "bed01_s03_o067_a01_20260825_193757_660"
+      ],
+      "size": 1
+    },
+    {
+      "batch_group_id": "s03_80kg_o068-o069",
+      "session_id": "s03",
+      "mass_kg": 80.0,
+      "first_order": 68,
+      "last_order": 69,
+      "capture_uids": [
+        "bed01_s03_o068_a02_20260825_193822_344",
+        "bed01_s03_o069_a01_20260825_193827_085"
+      ],
+      "size": 2
+    },
+    {
+      "batch_group_id": "s03_90kg_o070-o071",
+      "session_id": "s03",
+      "mass_kg": 90.0,
+      "first_order": 70,
+      "last_order": 71,
+      "capture_uids": [
+        "bed01_s03_o070_a01_20260825_193838_123",
+        "bed01_s03_o071_a01_20260825_193843_340"
+      ],
+      "size": 2
+    },
+    {
+      "batch_group_id": "s03_92.5kg_o072-o072",
+      "session_id": "s03",
+      "mass_kg": 92.5,
+      "first_order": 72,
+      "last_order": 72,
+      "capture_uids": [
+        "bed01_s03_o072_a01_20260825_193851_753"
+      ],
+      "size": 1
+    },
+    {
+      "batch_group_id": "s03_95kg_o073-o073",
+      "session_id": "s03",
+      "mass_kg": 95.0,
+      "first_order": 73,
+      "last_order": 73,
+      "capture_uids": [
+        "bed01_s03_o073_a01_20260825_193900_530"
+      ],
+      "size": 1
+    },
+    {
+      "batch_group_id": "s03_97.5kg_o074-o077",
+      "session_id": "s03",
+      "mass_kg": 97.5,
+      "first_order": 74,
+      "last_order": 77,
+      "capture_uids": [
+        "bed01_s03_o074_a01_20260825_193906_823",
+        "bed01_s03_o075_a01_20260825_193913_144",
+        "bed01_s03_o076_a01_20260825_193923_976",
+        "bed01_s03_o077_a01_20260825_193936_059"
+      ],
+      "size": 4
+    },
+    {
+      "batch_group_id": "s03_95kg_o078-o080",
+      "session_id": "s03",
+      "mass_kg": 95.0,
+      "first_order": 78,
+      "last_order": 80,
+      "capture_uids": [
+        "bed01_s03_o078_a01_20260825_193956_508",
+        "bed01_s03_o079_a01_20260825_194005_348",
+        "bed01_s03_o080_a01_20260825_194018_270"
+      ],
+      "size": 3
+    },
+    {
+      "batch_group_id": "s03_90kg_o081-o081",
+      "session_id": "s03",
+      "mass_kg": 90.0,
+      "first_order": 81,
+      "last_order": 81,
+      "capture_uids": [
+        "bed01_s03_o081_a01_20260825_194024_623"
+      ],
+      "size": 1
+    },
+    {
+      "batch_group_id": "s03_92.5kg_o082-o084",
+      "session_id": "s03",
+      "mass_kg": 92.5,
+      "first_order": 82,
+      "last_order": 84,
+      "capture_uids": [
+        "bed01_s03_o082_a01_20260825_194030_364",
+        "bed01_s03_o083_a01_20260825_194036_433",
+        "bed01_s03_o084_a01_20260825_194042_746"
+      ],
+      "size": 3
+    },
+    {
+      "batch_group_id": "s03_100kg_o085-o090",
+      "session_id": "s03",
+      "mass_kg": 100.0,
+      "first_order": 85,
+      "last_order": 90,
+      "capture_uids": [
+        "bed01_s03_o085_a01_20260825_194100_598",
+        "bed01_s03_o086_a01_20260825_194105_286",
+        "bed01_s03_o087_a01_20260825_194115_666",
+        "bed01_s03_o088_a01_20260825_194120_411",
+        "bed01_s03_o089_a01_20260825_194136_901",
+        "bed01_s03_o090_a01_20260825_194141_049"
+      ],
+      "size": 6
+    },
+    {
+      "batch_group_id": "s04_85kg_o001-o001",
+      "session_id": "s04",
+      "mass_kg": 85.0,
+      "first_order": 1,
+      "last_order": 1,
+      "capture_uids": [
+        "bed01_s04_o001_a02_20260825_194828_351"
+      ],
+      "size": 1
+    },
+    {
+      "batch_group_id": "s04_82.5kg_o002-o004",
+      "session_id": "s04",
+      "mass_kg": 82.5,
+      "first_order": 2,
+      "last_order": 4,
+      "capture_uids": [
+        "bed01_s04_o002_a01_20260825_194916_929",
+        "bed01_s04_o003_a01_20260825_194929_923",
+        "bed01_s04_o004_a01_20260825_194949_844"
+      ],
+      "size": 3
+    },
+    {
+      "batch_group_id": "s04_77.5kg_o005-o006",
+      "session_id": "s04",
+      "mass_kg": 77.5,
+      "first_order": 5,
+      "last_order": 6,
+      "capture_uids": [
+        "bed01_s04_o005_a01_20260825_195025_192",
+        "bed01_s04_o006_a01_20260825_195104_126"
+      ],
+      "size": 2
+    },
+    {
+      "batch_group_id": "s04_75kg_o007-o008",
+      "session_id": "s04",
+      "mass_kg": 75.0,
+      "first_order": 7,
+      "last_order": 8,
+      "capture_uids": [
+        "bed01_s04_o007_a01_20260825_195131_532",
+        "bed01_s04_o008_a01_20260825_195136_777"
+      ],
+      "size": 2
+    },
+    {
+      "batch_group_id": "s04_72.5kg_o009-o010",
+      "session_id": "s04",
+      "mass_kg": 72.5,
+      "first_order": 9,
+      "last_order": 10,
+      "capture_uids": [
+        "bed01_s04_o009_a03_20260825_195200_721",
+        "bed01_s04_o010_a01_20260825_195207_836"
+      ],
+      "size": 2
+    },
+    {
+      "batch_group_id": "s04_70kg_o011-o012",
+      "session_id": "s04",
+      "mass_kg": 70.0,
+      "first_order": 11,
+      "last_order": 12,
+      "capture_uids": [
+        "bed01_s04_o011_a01_20260825_195217_696",
+        "bed01_s04_o012_a01_20260825_195221_989"
+      ],
+      "size": 2
+    },
+    {
+      "batch_group_id": "s04_67.5kg_o013-o014",
+      "session_id": "s04",
+      "mass_kg": 67.5,
+      "first_order": 13,
+      "last_order": 14,
+      "capture_uids": [
+        "bed01_s04_o013_a01_20260825_195542_945",
+        "bed01_s04_o014_a01_20260825_195548_309"
+      ],
+      "size": 2
+    },
+    {
+      "batch_group_id": "s04_65kg_o015-o016",
+      "session_id": "s04",
+      "mass_kg": 65.0,
+      "first_order": 15,
+      "last_order": 16,
+      "capture_uids": [
+        "bed01_s04_o015_a01_20260825_195554_383",
+        "bed01_s04_o016_a01_20260825_195558_637"
+      ],
+      "size": 2
+    },
+    {
+      "batch_group_id": "s04_62.5kg_o017-o017",
+      "session_id": "s04",
+      "mass_kg": 62.5,
+      "first_order": 17,
+      "last_order": 17,
+      "capture_uids": [
+        "bed01_s04_o017_a01_20260825_195609_821"
+      ],
+      "size": 1
+    },
+    {
+      "batch_group_id": "s04_60kg_o018-o018",
+      "session_id": "s04",
+      "mass_kg": 60.0,
+      "first_order": 18,
+      "last_order": 18,
+      "capture_uids": [
+        "bed01_s04_o018_a01_20260825_195618_629"
+      ],
+      "size": 1
+    },
+    {
+      "batch_group_id": "s04_57.5kg_o019-o020",
+      "session_id": "s04",
+      "mass_kg": 57.5,
+      "first_order": 19,
+      "last_order": 20,
+      "capture_uids": [
+        "bed01_s04_o019_a01_20260825_195646_632",
+        "bed01_s04_o020_a01_20260825_195651_388"
+      ],
+      "size": 2
+    },
+    {
+      "batch_group_id": "s04_55kg_o021-o022",
+      "session_id": "s04",
+      "mass_kg": 55.0,
+      "first_order": 21,
+      "last_order": 22,
+      "capture_uids": [
+        "bed01_s04_o021_a01_20260825_195657_502",
+        "bed01_s04_o022_a01_20260825_195701_857"
+      ],
+      "size": 2
+    },
+    {
+      "batch_group_id": "s04_45kg_o023-o024",
+      "session_id": "s04",
+      "mass_kg": 45.0,
+      "first_order": 23,
+      "last_order": 24,
+      "capture_uids": [
+        "bed01_s04_o023_a01_20260825_195723_269",
+        "bed01_s04_o024_a01_20260825_195729_838"
+      ],
+      "size": 2
+    },
+    {
+      "batch_group_id": "s04_42.5kg_o025-o026",
+      "session_id": "s04",
+      "mass_kg": 42.5,
+      "first_order": 25,
+      "last_order": 26,
+      "capture_uids": [
+        "bed01_s04_o025_a01_20260825_195744_144",
+        "bed01_s04_o026_a01_20260825_195749_187"
+      ],
+      "size": 2
+    },
+    {
+      "batch_group_id": "s04_40kg_o027-o028",
+      "session_id": "s04",
+      "mass_kg": 40.0,
+      "first_order": 27,
+      "last_order": 28,
+      "capture_uids": [
+        "bed01_s04_o027_a01_20260825_195757_234",
+        "bed01_s04_o028_a01_20260825_195801_511"
+      ],
+      "size": 2
+    },
+    {
+      "batch_group_id": "s04_37.5kg_o029-o030",
+      "session_id": "s04",
+      "mass_kg": 37.5,
+      "first_order": 29,
+      "last_order": 30,
+      "capture_uids": [
+        "bed01_s04_o029_a01_20260825_195834_844",
+        "bed01_s04_o030_a01_20260825_195843_010"
+      ],
+      "size": 2
+    },
+    {
+      "batch_group_id": "s04_35kg_o031-o031",
+      "session_id": "s04",
+      "mass_kg": 35.0,
+      "first_order": 31,
+      "last_order": 31,
+      "capture_uids": [
+        "bed01_s04_o031_a01_20260825_195851_215"
+      ],
+      "size": 1
+    },
+    {
+      "batch_group_id": "s04_32.5kg_o032-o033",
+      "session_id": "s04",
+      "mass_kg": 32.5,
+      "first_order": 32,
+      "last_order": 33,
+      "capture_uids": [
+        "bed01_s04_o032_a01_20260825_195915_712",
+        "bed01_s04_o033_a01_20260825_200026_976"
+      ],
+      "size": 2
+    },
+    {
+      "batch_group_id": "s04_27.5kg_o034-o035",
+      "session_id": "s04",
+      "mass_kg": 27.5,
+      "first_order": 34,
+      "last_order": 35,
+      "capture_uids": [
+        "bed01_s04_o034_a01_20260825_200045_609",
+        "bed01_s04_o035_a01_20260825_200051_330"
+      ],
+      "size": 2
+    },
+    {
+      "batch_group_id": "s04_22.5kg_o036-o037",
+      "session_id": "s04",
+      "mass_kg": 22.5,
+      "first_order": 36,
+      "last_order": 37,
+      "capture_uids": [
+        "bed01_s04_o036_a01_20260825_200103_555",
+        "bed01_s04_o037_a01_20260825_200108_287"
+      ],
+      "size": 2
+    },
+    {
+      "batch_group_id": "s04_15kg_o038-o039",
+      "session_id": "s04",
+      "mass_kg": 15.0,
+      "first_order": 38,
+      "last_order": 39,
+      "capture_uids": [
+        "bed01_s04_o038_a01_20260825_200142_852",
+        "bed01_s04_o039_a01_20260825_200148_110"
+      ],
+      "size": 2
+    },
+    {
+      "batch_group_id": "s04_10kg_o040-o041",
+      "session_id": "s04",
+      "mass_kg": 10.0,
+      "first_order": 40,
+      "last_order": 41,
+      "capture_uids": [
+        "bed01_s04_o040_a01_20260825_200159_845",
+        "bed01_s04_o041_a01_20260825_200204_192"
+      ],
+      "size": 2
+    },
+    {
+      "batch_group_id": "s04_7.5kg_o042-o043",
+      "session_id": "s04",
+      "mass_kg": 7.5,
+      "first_order": 42,
+      "last_order": 43,
+      "capture_uids": [
+        "bed01_s04_o042_a01_20260825_200233_244",
+        "bed01_s04_o043_a01_20260825_200238_171"
+      ],
+      "size": 2
+    },
+    {
+      "batch_group_id": "s04_5kg_o044-o045",
+      "session_id": "s04",
+      "mass_kg": 5.0,
+      "first_order": 44,
+      "last_order": 45,
+      "capture_uids": [
+        "bed01_s04_o044_a01_20260825_200245_653",
+        "bed01_s04_o045_a01_20260825_200250_919"
+      ],
+      "size": 2
+    },
+    {
+      "batch_group_id": "s04_2.5kg_o046-o047",
+      "session_id": "s04",
+      "mass_kg": 2.5,
+      "first_order": 46,
+      "last_order": 47,
+      "capture_uids": [
+        "bed01_s04_o046_a01_20260825_200259_682",
+        "bed01_s04_o047_a01_20260825_200304_206"
+      ],
+      "size": 2
+    },
+    {
+      "batch_group_id": "s04_0kg_o048-o049",
+      "session_id": "s04",
+      "mass_kg": 0.0,
+      "first_order": 48,
+      "last_order": 49,
+      "capture_uids": [
+        "bed01_s04_o048_a01_20260825_200312_652",
+        "bed01_s04_o049_a03_20260825_200326_203"
+      ],
+      "size": 2
+    },
+    {
+      "batch_group_id": "s06_0kg_o001-o005",
+      "session_id": "s06",
+      "mass_kg": 0.0,
+      "first_order": 1,
+      "last_order": 5,
+      "capture_uids": [
+        "bed01_s06_o001_a01_20260827_204619_755",
+        "bed01_s06_o002_a01_20260827_204623_914",
+        "bed01_s06_o003_a01_20260827_204627_773",
+        "bed01_s06_o004_a01_20260827_204809_835",
+        "bed01_s06_o005_a01_20260827_204814_209"
+      ],
+      "size": 5
+    },
+    {
+      "batch_group_id": "s06_2.5kg_o006-o008",
+      "session_id": "s06",
+      "mass_kg": 2.5,
+      "first_order": 6,
+      "last_order": 8,
+      "capture_uids": [
+        "bed01_s06_o006_a01_20260827_204844_175",
+        "bed01_s06_o007_a01_20260827_204848_396",
+        "bed01_s06_o008_a01_20260827_204853_225"
+      ],
+      "size": 3
+    },
+    {
+      "batch_group_id": "s06_5kg_o009-o011",
+      "session_id": "s06",
+      "mass_kg": 5.0,
+      "first_order": 9,
+      "last_order": 11,
+      "capture_uids": [
+        "bed01_s06_o009_a01_20260827_204916_612",
+        "bed01_s06_o010_a01_20260827_204920_499",
+        "bed01_s06_o011_a01_20260827_204924_378"
+      ],
+      "size": 3
+    },
+    {
+      "batch_group_id": "s06_7.5kg_o012-o014",
+      "session_id": "s06",
+      "mass_kg": 7.5,
+      "first_order": 12,
+      "last_order": 14,
+      "capture_uids": [
+        "bed01_s06_o012_a01_20260827_204932_334",
+        "bed01_s06_o013_a01_20260827_204936_781",
+        "bed01_s06_o014_a01_20260827_204940_999"
+      ],
+      "size": 3
+    },
+    {
+      "batch_group_id": "s06_10kg_o015-o018",
+      "session_id": "s06",
+      "mass_kg": 10.0,
+      "first_order": 15,
+      "last_order": 18,
+      "capture_uids": [
+        "bed01_s06_o015_a01_20260827_204955_112",
+        "bed01_s06_o016_a01_20260827_204959_312",
+        "bed01_s06_o017_a01_20260827_205004_278",
+        "bed01_s06_o018_a01_20260827_205008_863"
+      ],
+      "size": 4
+    },
+    {
+      "batch_group_id": "s06_12.5kg_o019-o021",
+      "session_id": "s06",
+      "mass_kg": 12.5,
+      "first_order": 19,
+      "last_order": 21,
+      "capture_uids": [
+        "bed01_s06_o019_a01_20260827_205016_667",
+        "bed01_s06_o020_a01_20260827_205021_087",
+        "bed01_s06_o021_a01_20260827_205025_592"
+      ],
+      "size": 3
+    },
+    {
+      "batch_group_id": "s06_15kg_o022-o024",
+      "session_id": "s06",
+      "mass_kg": 15.0,
+      "first_order": 22,
+      "last_order": 24,
+      "capture_uids": [
+        "bed01_s06_o022_a01_20260827_205035_941",
+        "bed01_s06_o023_a01_20260827_205040_452",
+        "bed01_s06_o024_a01_20260827_205044_338"
+      ],
+      "size": 3
+    },
+    {
+      "batch_group_id": "s06_17.5kg_o025-o027",
+      "session_id": "s06",
+      "mass_kg": 17.5,
+      "first_order": 25,
+      "last_order": 27,
+      "capture_uids": [
+        "bed01_s06_o025_a01_20260827_205058_933",
+        "bed01_s06_o026_a01_20260827_205103_362",
+        "bed01_s06_o027_a01_20260827_205107_941"
+      ],
+      "size": 3
+    },
+    {
+      "batch_group_id": "s06_20kg_o028-o031",
+      "session_id": "s06",
+      "mass_kg": 20.0,
+      "first_order": 28,
+      "last_order": 31,
+      "capture_uids": [
+        "bed01_s06_o028_a01_20260827_205131_449",
+        "bed01_s06_o029_a01_20260827_205136_492",
+        "bed01_s06_o030_a01_20260827_205141_472",
+        "bed01_s06_o031_a01_20260827_205145_448"
+      ],
+      "size": 4
+    },
+    {
+      "batch_group_id": "s06_22.5kg_o032-o036",
+      "session_id": "s06",
+      "mass_kg": 22.5,
+      "first_order": 32,
+      "last_order": 36,
+      "capture_uids": [
+        "bed01_s06_o032_a01_20260827_205156_290",
+        "bed01_s06_o033_a01_20260827_205201_096",
+        "bed01_s06_o034_a01_20260827_205206_503",
+        "bed01_s06_o035_a01_20260827_205210_800",
+        "bed01_s06_o036_a01_20260827_205215_084"
+      ],
+      "size": 5
+    },
+    {
+      "batch_group_id": "s06_15kg_o037-o040",
+      "session_id": "s06",
+      "mass_kg": 15.0,
+      "first_order": 37,
+      "last_order": 40,
+      "capture_uids": [
+        "bed01_s06_o037_a01_20260827_205234_790",
+        "bed01_s06_o038_a01_20260827_205239_082",
+        "bed01_s06_o039_a01_20260827_205243_226",
+        "bed01_s06_o040_a01_20260827_205248_789"
+      ],
+      "size": 4
+    },
+    {
+      "batch_group_id": "s06_17.5kg_o041-o044",
+      "session_id": "s06",
+      "mass_kg": 17.5,
+      "first_order": 41,
+      "last_order": 44,
+      "capture_uids": [
+        "bed01_s06_o041_a01_20260827_205256_807",
+        "bed01_s06_o042_a01_20260827_205301_070",
+        "bed01_s06_o043_a01_20260827_205307_687",
+        "bed01_s06_o044_a01_20260827_205313_346"
+      ],
+      "size": 4
+    },
+    {
+      "batch_group_id": "s06_30kg_o045-o048",
+      "session_id": "s06",
+      "mass_kg": 30.0,
+      "first_order": 45,
+      "last_order": 48,
+      "capture_uids": [
+        "bed01_s06_o045_a01_20260827_205327_196",
+        "bed01_s06_o046_a01_20260827_205332_490",
+        "bed01_s06_o047_a01_20260827_205336_698",
+        "bed01_s06_o048_a01_20260827_205340_717"
+      ],
+      "size": 4
+    },
+    {
+      "batch_group_id": "s06_32.5kg_o049-o053",
+      "session_id": "s06",
+      "mass_kg": 32.5,
+      "first_order": 49,
+      "last_order": 53,
+      "capture_uids": [
+        "bed01_s06_o049_a01_20260827_205349_186",
+        "bed01_s06_o050_a01_20260827_205353_206",
+        "bed01_s06_o051_a01_20260827_205359_280",
+        "bed01_s06_o052_a01_20260827_205403_682",
+        "bed01_s06_o053_a01_20260827_205408_467"
+      ],
+      "size": 5
+    },
+    {
+      "batch_group_id": "s06_35kg_o054-o058",
+      "session_id": "s06",
+      "mass_kg": 35.0,
+      "first_order": 54,
+      "last_order": 58,
+      "capture_uids": [
+        "bed01_s06_o054_a01_20260827_205421_483",
+        "bed01_s06_o055_a01_20260827_205425_611",
+        "bed01_s06_o056_a01_20260827_205429_643",
+        "bed01_s06_o057_a01_20260827_205445_444",
+        "bed01_s06_o058_a01_20260827_205449_664"
+      ],
+      "size": 5
+    },
+    {
+      "batch_group_id": "s06_37.5kg_o059-o061",
+      "session_id": "s06",
+      "mass_kg": 37.5,
+      "first_order": 59,
+      "last_order": 61,
+      "capture_uids": [
+        "bed01_s06_o059_a01_20260827_205459_323",
+        "bed01_s06_o060_a01_20260827_205503_824",
+        "bed01_s06_o061_a01_20260827_205508_165"
+      ],
+      "size": 3
+    },
+    {
+      "batch_group_id": "s06_40kg_o062-o066",
+      "session_id": "s06",
+      "mass_kg": 40.0,
+      "first_order": 62,
+      "last_order": 66,
+      "capture_uids": [
+        "bed01_s06_o062_a01_20260827_205530_044",
+        "bed01_s06_o063_a01_20260827_205533_969",
+        "bed01_s06_o064_a01_20260827_205538_220",
+        "bed01_s06_o065_a01_20260827_205542_261",
+        "bed01_s06_o066_a01_20260827_205546_644"
+      ],
+      "size": 5
+    },
+    {
+      "batch_group_id": "s06_42.5kg_o067-o069",
+      "session_id": "s06",
+      "mass_kg": 42.5,
+      "first_order": 67,
+      "last_order": 69,
+      "capture_uids": [
+        "bed01_s06_o067_a01_20260827_205611_212",
+        "bed01_s06_o068_a01_20260827_205616_151",
+        "bed01_s06_o069_a01_20260827_205620_567"
+      ],
+      "size": 3
+    },
+    {
+      "batch_group_id": "s06_45kg_o070-o073",
+      "session_id": "s06",
+      "mass_kg": 45.0,
+      "first_order": 70,
+      "last_order": 73,
+      "capture_uids": [
+        "bed01_s06_o070_a01_20260827_205629_154",
+        "bed01_s06_o071_a01_20260827_205633_016",
+        "bed01_s06_o072_a01_20260827_205636_933",
+        "bed01_s06_o073_a01_20260827_205641_007"
+      ],
+      "size": 4
+    },
+    {
+      "batch_group_id": "s06_47.5kg_o074-o076",
+      "session_id": "s06",
+      "mass_kg": 47.5,
+      "first_order": 74,
+      "last_order": 76,
+      "capture_uids": [
+        "bed01_s06_o074_a01_20260827_205650_977",
+        "bed01_s06_o075_a01_20260827_205655_379",
+        "bed01_s06_o076_a01_20260827_205659_733"
+      ],
+      "size": 3
+    },
+    {
+      "batch_group_id": "s06_50kg_o077-o082",
+      "session_id": "s06",
+      "mass_kg": 50.0,
+      "first_order": 77,
+      "last_order": 82,
+      "capture_uids": [
+        "bed01_s06_o077_a01_20260827_205714_843",
+        "bed01_s06_o078_a01_20260827_205719_180",
+        "bed01_s06_o079_a01_20260827_205723_302",
+        "bed01_s06_o080_a01_20260827_205728_876",
+        "bed01_s06_o081_a01_20260827_205732_780",
+        "bed01_s06_o082_a01_20260827_205736_679"
+      ],
+      "size": 6
+    },
+    {
+      "batch_group_id": "s06_52.5kg_o083-o086",
+      "session_id": "s06",
+      "mass_kg": 52.5,
+      "first_order": 83,
+      "last_order": 86,
+      "capture_uids": [
+        "bed01_s06_o083_a01_20260827_205820_118",
+        "bed01_s06_o084_a01_20260827_205824_640",
+        "bed01_s06_o085_a01_20260827_205830_762",
+        "bed01_s06_o086_a01_20260827_205835_130"
+      ],
+      "size": 4
+    },
+    {
+      "batch_group_id": "s06_55kg_o087-o090",
+      "session_id": "s06",
+      "mass_kg": 55.0,
+      "first_order": 87,
+      "last_order": 90,
+      "capture_uids": [
+        "bed01_s06_o087_a01_20260827_205852_251",
+        "bed01_s06_o088_a01_20260827_205856_419",
+        "bed01_s06_o089_a01_20260827_205900_454",
+        "bed01_s06_o090_a01_20260827_205904_401"
+      ],
+      "size": 4
+    },
+    {
+      "batch_group_id": "s06_57.5kg_o091-o093",
+      "session_id": "s06",
+      "mass_kg": 57.5,
+      "first_order": 91,
+      "last_order": 93,
+      "capture_uids": [
+        "bed01_s06_o091_a01_20260827_205924_835",
+        "bed01_s06_o092_a01_20260827_205929_013",
+        "bed01_s06_o093_a01_20260827_205933_146"
+      ],
+      "size": 3
+    },
+    {
+      "batch_group_id": "s06_60kg_o094-o099",
+      "session_id": "s06",
+      "mass_kg": 60.0,
+      "first_order": 94,
+      "last_order": 99,
+      "capture_uids": [
+        "bed01_s06_o094_a01_20260827_205948_865",
+        "bed01_s06_o095_a01_20260827_205954_284",
+        "bed01_s06_o096_a01_20260827_205958_394",
+        "bed01_s06_o097_a01_20260827_210002_451",
+        "bed01_s06_o098_a01_20260827_210006_451",
+        "bed01_s06_o099_a01_20260827_210010_546"
+      ],
+      "size": 6
+    },
+    {
+      "batch_group_id": "s06_62.5kg_o100-o103",
+      "session_id": "s06",
+      "mass_kg": 62.5,
+      "first_order": 100,
+      "last_order": 103,
+      "capture_uids": [
+        "bed01_s06_o100_a01_20260827_210019_162",
+        "bed01_s06_o101_a01_20260827_210024_772",
+        "bed01_s06_o102_a01_20260827_210029_220",
+        "bed01_s06_o103_a01_20260827_210034_640"
+      ],
+      "size": 4
+    },
+    {
+      "batch_group_id": "s06_65kg_o104-o107",
+      "session_id": "s06",
+      "mass_kg": 65.0,
+      "first_order": 104,
+      "last_order": 107,
+      "capture_uids": [
+        "bed01_s06_o104_a01_20260827_210046_184",
+        "bed01_s06_o105_a01_20260827_210050_177",
+        "bed01_s06_o106_a01_20260827_210054_218",
+        "bed01_s06_o107_a01_20260827_210058_224"
+      ],
+      "size": 4
+    },
+    {
+      "batch_group_id": "s06_67.5kg_o108-o112",
+      "session_id": "s06",
+      "mass_kg": 67.5,
+      "first_order": 108,
+      "last_order": 112,
+      "capture_uids": [
+        "bed01_s06_o108_a01_20260827_210106_148",
+        "bed01_s06_o109_a01_20260827_210110_255",
+        "bed01_s06_o110_a01_20260827_210114_441",
+        "bed01_s06_o111_a01_20260827_210118_660",
+        "bed01_s06_o112_a01_20260827_210122_825"
+      ],
+      "size": 5
+    },
+    {
+      "batch_group_id": "s06_70kg_o113-o117",
+      "session_id": "s06",
+      "mass_kg": 70.0,
+      "first_order": 113,
+      "last_order": 117,
+      "capture_uids": [
+        "bed01_s06_o113_a01_20260827_210142_924",
+        "bed01_s06_o114_a01_20260827_210147_017",
+        "bed01_s06_o115_a01_20260827_210151_576",
+        "bed01_s06_o116_a01_20260827_210156_291",
+        "bed01_s06_o117_a01_20260827_210200_187"
+      ],
+      "size": 5
+    },
+    {
+      "batch_group_id": "s06_72.5kg_o118-o123",
+      "session_id": "s06",
+      "mass_kg": 72.5,
+      "first_order": 118,
+      "last_order": 123,
+      "capture_uids": [
+        "bed01_s06_o118_a01_20260827_210207_451",
+        "bed01_s06_o119_a01_20260827_210212_057",
+        "bed01_s06_o120_a01_20260827_210218_899",
+        "bed01_s06_o121_a01_20260827_210225_138",
+        "bed01_s06_o122_a01_20260827_210231_246",
+        "bed01_s06_o123_a01_20260827_210236_817"
+      ],
+      "size": 6
+    },
+    {
+      "batch_group_id": "s06_75kg_o124-o127",
+      "session_id": "s06",
+      "mass_kg": 75.0,
+      "first_order": 124,
+      "last_order": 127,
+      "capture_uids": [
+        "bed01_s06_o124_a01_20260827_210256_651",
+        "bed01_s06_o125_a01_20260827_210300_860",
+        "bed01_s06_o126_a01_20260827_210304_693",
+        "bed01_s06_o127_a01_20260827_210308_659"
+      ],
+      "size": 4
+    },
+    {
+      "batch_group_id": "s06_77.5kg_o128-o131",
+      "session_id": "s06",
+      "mass_kg": 77.5,
+      "first_order": 128,
+      "last_order": 131,
+      "capture_uids": [
+        "bed01_s06_o128_a01_20260827_210316_524",
+        "bed01_s06_o129_a01_20260827_210321_375",
+        "bed01_s06_o130_a01_20260827_210325_645",
+        "bed01_s06_o131_a01_20260827_210329_775"
+      ],
+      "size": 4
+    },
+    {
+      "batch_group_id": "s06_80kg_o132-o135",
+      "session_id": "s06",
+      "mass_kg": 80.0,
+      "first_order": 132,
+      "last_order": 135,
+      "capture_uids": [
+        "bed01_s06_o132_a01_20260827_210340_771",
+        "bed01_s06_o133_a01_20260827_210344_653",
+        "bed01_s06_o134_a01_20260827_210348_536",
+        "bed01_s06_o135_a01_20260827_210352_319"
+      ],
+      "size": 4
+    },
+    {
+      "batch_group_id": "s06_82.5kg_o136-o138",
+      "session_id": "s06",
+      "mass_kg": 82.5,
+      "first_order": 136,
+      "last_order": 138,
+      "capture_uids": [
+        "bed01_s06_o136_a01_20260827_210359_923",
+        "bed01_s06_o137_a01_20260827_210405_337",
+        "bed01_s06_o138_a01_20260827_210410_172"
+      ],
+      "size": 3
+    },
+    {
+      "batch_group_id": "s06_85kg_o139-o142",
+      "session_id": "s06",
+      "mass_kg": 85.0,
+      "first_order": 139,
+      "last_order": 142,
+      "capture_uids": [
+        "bed01_s06_o139_a01_20260827_210419_509",
+        "bed01_s06_o140_a01_20260827_210425_460",
+        "bed01_s06_o141_a01_20260827_210430_340",
+        "bed01_s06_o142_a01_20260827_210435_806"
+      ],
+      "size": 4
+    },
+    {
+      "batch_group_id": "s06_87.5kg_o143-o146",
+      "session_id": "s06",
+      "mass_kg": 87.5,
+      "first_order": 143,
+      "last_order": 146,
+      "capture_uids": [
+        "bed01_s06_o143_a01_20260827_210450_856",
+        "bed01_s06_o144_a01_20260827_210455_770",
+        "bed01_s06_o145_a01_20260827_210500_627",
+        "bed01_s06_o146_a01_20260827_210505_382"
+      ],
+      "size": 4
+    },
+    {
+      "batch_group_id": "s06_90kg_o147-o151",
+      "session_id": "s06",
+      "mass_kg": 90.0,
+      "first_order": 147,
+      "last_order": 151,
+      "capture_uids": [
+        "bed01_s06_o147_a01_20260827_210526_648",
+        "bed01_s06_o148_a01_20260827_210530_782",
+        "bed01_s06_o149_a01_20260827_210534_787",
+        "bed01_s06_o150_a01_20260827_210539_223",
+        "bed01_s06_o151_a01_20260827_210543_199"
+      ],
+      "size": 5
+    },
+    {
+      "batch_group_id": "s06_92.5kg_o152-o156",
+      "session_id": "s06",
+      "mass_kg": 92.5,
+      "first_order": 152,
+      "last_order": 156,
+      "capture_uids": [
+        "bed01_s06_o152_a01_20260827_210548_676",
+        "bed01_s06_o153_a01_20260827_210553_531",
+        "bed01_s06_o154_a01_20260827_210558_585",
+        "bed01_s06_o155_a01_20260827_210603_326",
+        "bed01_s06_o156_a01_20260827_210608_059"
+      ],
+      "size": 5
+    },
+    {
+      "batch_group_id": "s06_95kg_o157-o161",
+      "session_id": "s06",
+      "mass_kg": 95.0,
+      "first_order": 157,
+      "last_order": 161,
+      "capture_uids": [
+        "bed01_s06_o157_a01_20260827_210617_428",
+        "bed01_s06_o158_a01_20260827_210621_359",
+        "bed01_s06_o159_a01_20260827_210625_476",
+        "bed01_s06_o160_a01_20260827_210630_438",
+        "bed01_s06_o161_a01_20260827_210634_710"
+      ],
+      "size": 5
+    },
+    {
+      "batch_group_id": "s06_97.5kg_o162-o165",
+      "session_id": "s06",
+      "mass_kg": 97.5,
+      "first_order": 162,
+      "last_order": 165,
+      "capture_uids": [
+        "bed01_s06_o162_a01_20260827_210643_179",
+        "bed01_s06_o163_a01_20260827_210649_385",
+        "bed01_s06_o164_a01_20260827_210655_228",
+        "bed01_s06_o165_a01_20260827_210701_270"
+      ],
+      "size": 4
+    },
+    {
+      "batch_group_id": "s06_100kg_o166-o174",
+      "session_id": "s06",
+      "mass_kg": 100.0,
+      "first_order": 166,
+      "last_order": 174,
+      "capture_uids": [
+        "bed01_s06_o166_a01_20260827_210729_305",
+        "bed01_s06_o167_a01_20260827_210733_322",
+        "bed01_s06_o168_a01_20260827_210737_456",
+        "bed01_s06_o169_a01_20260827_210741_487",
+        "bed01_s06_o170_a01_20260827_210745_928",
+        "bed01_s06_o171_a01_20260827_210749_966",
+        "bed01_s06_o172_a01_20260827_210754_579",
+        "bed01_s06_o173_a01_20260827_210758_821",
+        "bed01_s06_o174_a01_20260827_210802_915"
+      ],
+      "size": 9
+    },
+    {
+      "batch_group_id": "s06_102.5kg_o175-o178",
+      "session_id": "s06",
+      "mass_kg": 102.5,
+      "first_order": 175,
+      "last_order": 178,
+      "capture_uids": [
+        "bed01_s06_o175_a01_20260827_210815_406",
+        "bed01_s06_o176_a01_20260827_210820_264",
+        "bed01_s06_o177_a01_20260827_210824_920",
+        "bed01_s06_o178_a01_20260827_210829_392"
+      ],
+      "size": 4
+    },
+    {
+      "batch_group_id": "s06_105kg_o179-o183",
+      "session_id": "s06",
+      "mass_kg": 105.0,
+      "first_order": 179,
+      "last_order": 183,
+      "capture_uids": [
+        "bed01_s06_o179_a01_20260827_210839_915",
+        "bed01_s06_o180_a01_20260827_210844_022",
+        "bed01_s06_o181_a01_20260827_210848_132",
+        "bed01_s06_o182_a01_20260827_210852_480",
+        "bed01_s06_o183_a01_20260827_210857_794"
+      ],
+      "size": 5
+    },
+    {
+      "batch_group_id": "s06_107.5kg_o184-o187",
+      "session_id": "s06",
+      "mass_kg": 107.5,
+      "first_order": 184,
+      "last_order": 187,
+      "capture_uids": [
+        "bed01_s06_o184_a01_20260827_210907_431",
+        "bed01_s06_o185_a01_20260827_210913_811",
+        "bed01_s06_o186_a01_20260827_210918_753",
+        "bed01_s06_o187_a01_20260827_210924_749"
+      ],
+      "size": 4
+    },
+    {
+      "batch_group_id": "s06_105kg_o188-o190",
+      "session_id": "s06",
+      "mass_kg": 105.0,
+      "first_order": 188,
+      "last_order": 190,
+      "capture_uids": [
+        "bed01_s06_o188_a01_20260827_210934_725",
+        "bed01_s06_o189_a01_20260827_210939_351",
+        "bed01_s06_o190_a01_20260827_210943_429"
+      ],
+      "size": 3
+    },
+    {
+      "batch_group_id": "s06_100kg_o191-o193",
+      "session_id": "s06",
+      "mass_kg": 100.0,
+      "first_order": 191,
+      "last_order": 193,
+      "capture_uids": [
+        "bed01_s06_o191_a01_20260827_210952_184",
+        "bed01_s06_o192_a01_20260827_210956_504",
+        "bed01_s06_o193_a01_20260827_211000_433"
+      ],
+      "size": 3
+    },
+    {
+      "batch_group_id": "s06_90kg_o194-o197",
+      "session_id": "s06",
+      "mass_kg": 90.0,
+      "first_order": 194,
+      "last_order": 197,
+      "capture_uids": [
+        "bed01_s06_o194_a01_20260827_211013_807",
+        "bed01_s06_o195_a01_20260827_211017_836",
+        "bed01_s06_o196_a01_20260827_211021_933",
+        "bed01_s06_o197_a01_20260827_211025_935"
+      ],
+      "size": 4
+    },
+    {
+      "batch_group_id": "s06_70kg_o198-o201",
+      "session_id": "s06",
+      "mass_kg": 70.0,
+      "first_order": 198,
+      "last_order": 201,
+      "capture_uids": [
+        "bed01_s06_o198_a02_20260827_211043_571",
+        "bed01_s06_o199_a01_20260827_211048_044",
+        "bed01_s06_o200_a01_20260827_211053_621",
+        "bed01_s06_o201_a01_20260827_211118_177"
+      ],
+      "size": 4
+    },
+    {
+      "batch_group_id": "s06_50kg_o202-o206",
+      "session_id": "s06",
+      "mass_kg": 50.0,
+      "first_order": 202,
+      "last_order": 206,
+      "capture_uids": [
+        "bed01_s06_o202_a01_20260827_211137_185",
+        "bed01_s06_o203_a01_20260827_211141_032",
+        "bed01_s06_o204_a01_20260827_211144_939",
+        "bed01_s06_o205_a01_20260827_211149_641",
+        "bed01_s06_o206_a01_20260827_211153_435"
+      ],
+      "size": 5
+    },
+    {
+      "batch_group_id": "s06_40kg_o207-o213",
+      "session_id": "s06",
+      "mass_kg": 40.0,
+      "first_order": 207,
+      "last_order": 213,
+      "capture_uids": [
+        "bed01_s06_o207_a01_20260827_211307_415",
+        "bed01_s06_o208_a01_20260827_211311_297",
+        "bed01_s06_o209_a01_20260827_211315_091",
+        "bed01_s06_o210_a01_20260827_211319_117",
+        "bed01_s06_o211_a01_20260827_211322_900",
+        "bed01_s06_o212_a01_20260827_211327_008",
+        "bed01_s06_o213_a01_20260827_211335_650"
+      ],
+      "size": 7
+    },
+    {
+      "batch_group_id": "s06_20kg_o214-o218",
+      "session_id": "s06",
+      "mass_kg": 20.0,
+      "first_order": 214,
+      "last_order": 218,
+      "capture_uids": [
+        "bed01_s06_o214_a01_20260827_211454_066",
+        "bed01_s06_o215_a01_20260827_211457_964",
+        "bed01_s06_o216_a01_20260827_211501_746",
+        "bed01_s06_o217_a01_20260827_211505_513",
+        "bed01_s06_o218_a01_20260827_211509_159"
+      ],
+      "size": 5
+    }
+  ]
+}

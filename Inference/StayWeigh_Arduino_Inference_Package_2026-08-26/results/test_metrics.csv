@@ -1,0 +1,3 @@
+range,test_captures,mae_kg,median_absolute_error_kg,rmse_kg,maximum_absolute_error_kg,mean_signed_error_kg
+all_nonzero,47,6.0674977,5.9274749755859375,7.31728982925415,17.5,5.059391498565674
+40_to_90_kg,28,7.055393,6.651390075683594,8.22848892211914,17.5,6.904567718505859
