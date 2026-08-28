@@ -12,4 +12,4 @@ __pycache__/
 **/.pytest_cache/
 
 # Rebuildable inference cache
-Inference/StayWeigh_GreyBox_StateSpace_Ridge_Prototype_2026-08-27/cache/
+train_and_inference/StayWeigh_GreyBox_StateSpace_Ridge_Prototype_2026-08-27/cache/

@@ -1,6 +1,6 @@
 {
   "evaluation_protocol": {
-    "split_manifest": "/Users/arthurahn/Desktop/UNIST/2026-1.5/임베디드 SW 경진대회/Inference/StayWeigh_GreyBox_StateSpace_Ridge_Prototype_2026-08-27/results/split_manifest.json",
+    "split_manifest": "/Users/arthurahn/Desktop/UNIST/2026-1.5/임베디드 SW 경진대회/train_and_inference/StayWeigh_GreyBox_StateSpace_Ridge_Prototype_2026-08-27/results/split_manifest.json",
     "strategy": "one fixed validation capture per repeated mass; contiguous same-session same-mass captures recorded as placement batch groups",
     "selection": "state order and Ridge alpha selected on the fixed validation split",
     "train_captures": 314,

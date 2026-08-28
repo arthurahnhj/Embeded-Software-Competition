@@ -57,7 +57,7 @@ Finder에서 `TRAIN_GREYBOX.command`를 더블클릭합니다.
 터미널에서는 다음과 같습니다.
 
 ```bash
-cd "/Users/arthurahn/Desktop/UNIST/2026-1.5/임베디드 SW 경진대회/Inference/StayWeigh_GreyBox_StateSpace_Ridge_Prototype_2026-08-27"
+cd "/Users/arthurahn/Desktop/UNIST/2026-1.5/임베디드 SW 경진대회/train_and_inference/StayWeigh_GreyBox_StateSpace_Ridge_Prototype_2026-08-27"
 python3 train_greybox.py
 ```
 
