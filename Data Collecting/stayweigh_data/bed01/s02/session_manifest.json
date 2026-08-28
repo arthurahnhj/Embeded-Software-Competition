@@ -1,0 +1,40 @@
+{
+  "collector_version": "1.0.0",
+  "config": {
+    "actuator_mount_id": "am01",
+    "baud": 115200,
+    "bed_id": "bed01",
+    "load_position": "center",
+    "masses_kg": [
+      0.0
+    ],
+    "power_cycle_id": "pc01",
+    "pre_pp_warn": 30,
+    "replay_source": "",
+    "requested_port": "auto",
+    "rounds": 1,
+    "seed": 4182182855,
+    "sensor_mount_id": "sm01",
+    "session_id": "s02",
+    "transport_mode": "serial"
+  },
+  "created_at_utc": "2026-08-25T10:18:03.419+00:00",
+  "firmware_locked_at_utc": "2026-08-25T10:18:44.729+00:00",
+  "firmware_signature": {
+    "chirp_end_hz": "700",
+    "chirp_samples": "1800",
+    "chirp_start_hz": "80",
+    "dac_amplitude": "60",
+    "dac_mid": "2048",
+    "dummy_adc_read": "0",
+    "post_samples": "100",
+    "pre_samples": "100",
+    "sample_rate_hz": "2000",
+    "total_samples": "2000"
+  },
+  "last_transport": {
+    "opened_at_utc": "2026-08-25T10:18:03.452+00:00",
+    "selected_port": "/dev/cu.usbmodem101"
+  },
+  "schema_version": 1
+}
